@@ -45,16 +45,16 @@ form.addEventListener('submit', async (event) => {
   ].join('\n\n');
   panel.hidden = false;
   draft.focus();
-  status.textContent = 'Your draft is ready to copy.';
+  status.textContent = 'Your enquiry is ready to copy.';
 });
 
 document.querySelector('#copy').addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(draft.value);
-    status.textContent = 'Draft copied.';
+    status.textContent = 'Enquiry copied.';
   } catch {
     draft.focus();
     draft.select();
-    status.textContent = 'The draft is selected. Use your device’s copy command.';
+    status.textContent = 'The enquiry is selected. Use your device’s copy command.';
   }
 });

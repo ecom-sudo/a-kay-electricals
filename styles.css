@@ -45,19 +45,23 @@ h1, h2, h3, p { margin: 0; }
 .mint:hover { background: #a5f5d1; }
 .ghost { color: var(--ink); background: #fff; border-color: var(--line); }
 .ghost:hover { background: var(--mist); }
-.hero { border-block: 1px solid #edf0f2; background: radial-gradient(ellipse at 86% 82%, #d9f8eb, transparent 58%), radial-gradient(ellipse at 88% 4%, #eeebf8, transparent 52%), #f8f9fa; }
-.hero-inner { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: clamp(20px, 4vw, 58px); padding-block: clamp(52px, 8vw, 114px); }
-.hero-copy { position: relative; z-index: 1; }
-.hero-visual { position: relative; border-radius: 22px; box-shadow: 0 22px 55px #15192629, 0 6px 40px #00df9340; }
-.hero-visual::after { content: ""; position: absolute; inset: auto 14% 0; height: 2px; background: linear-gradient(90deg, transparent, var(--electric), transparent); box-shadow: 0 0 14px #00df93b0; }
-.hero-visual img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 66% center; border-radius: inherit; }
+.hero { position: relative; isolation: isolate; overflow: hidden; background: #0c1817; color: #fff; }
+.hero-inner { position: relative; z-index: 1; display: flex; align-items: center; min-height: clamp(540px, 52vw, 780px); padding-block: 72px; }
+.hero-copy { width: min(54%, 640px); }
+.hero-visual { position: absolute; inset: 0; overflow: hidden; }
+.hero-visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #0c1817 5%, #0c1817 25%, #0c1817eb 36%, #0c181771 52%, #0c181700 71%); }
+.hero-visual img { position: absolute; inset: 0 -5% 0 auto; width: 71%; height: 100%; object-fit: cover; object-position: center 13%; }
 .eyebrow { display: flex; align-items: center; gap: 9px; color: var(--violet); font-size: 11px; font-weight: 700; letter-spacing: .15em; margin-bottom: 20px; }
 .eyebrow span { background: currentColor; border-radius: 50%; width: 7px; height: 7px; flex: none; }
 h1 { font-size: clamp(52px, 7vw, 105px); font-weight: 800; letter-spacing: -.073em; line-height: .99; }
 .hero h1 { font-size: clamp(48px, 5.6vw, 86px); }
 h1 em { color: var(--green); font-style: normal; }
-.hero .eyebrow, .contact .eyebrow { color: var(--green); }
+.hero h1 em, .hero .eyebrow { color: var(--mint); }
+.contact .eyebrow { color: var(--green); }
 .hero .eyebrow span { box-shadow: 0 0 0 4px #00df9326, 0 0 14px #00df9380; }
+.hero .lede { color: #e5efec; }
+.hero .ghost { background: #101b1bc9; border-color: #e3f8ef69; color: #fff; }
+.hero .ghost:hover { background: #253834; }
 .lede { margin-top: 24px; color: var(--muted); max-width: 400px; font-size: clamp(16px, 1.4vw, 19px); }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
 .hero .mint {
@@ -76,12 +80,15 @@ h3 { font-size: 23px; letter-spacing: -.04em; line-height: 1.2; font-weight: 800
 .heading > p, .card p, .process li p, .faq details p { color: var(--muted); }
 .heading > p { max-width: 260px; }
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.card { border: 1px solid var(--line); background: #fff; padding: 24px 24px 22px; border-radius: 12px; display: flex; flex-direction: column; align-items: start; }
+.card { border: 1px solid var(--line); background: #fff; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.card-content { display: flex; flex: 1; flex-direction: column; align-items: start; padding: 22px 24px; }
 .card:hover, .card:focus-within { border-color: #79b39a; }
-.symbol { display: grid; place-items: center; background: var(--green-wash); color: var(--green); width: 44px; height: 44px; border-radius: 10px; font-size: 26px; margin-bottom: 25px; }
-.card:nth-child(3n+2) .symbol { background: var(--lilac); color: #563d80; }
+.card-preview { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: var(--mist); }
+.card-preview::before { content: ""; position: absolute; inset: 50% 0 auto; aspect-ratio: 1; translate: 0 -50%; background: url("assets/service-previews.jpg") var(--tile-x, 0%) var(--tile-y, 0%) / 300% 200% no-repeat; }
+.preview-lighting, .preview-inspections { --tile-x: 50%; }
+.preview-units, .preview-charging { --tile-x: 100%; }
+.preview-rewires, .preview-inspections, .preview-charging { --tile-y: 100%; }
 .card:has([data-service="Home EV charging"]) { background: linear-gradient(145deg, #fff 35%, var(--green-wash)); border-color: #a7dfcb; }
-.card:has([data-service="Home EV charging"]) .symbol { background: var(--mint); box-shadow: 0 0 16px #00df9340; }
 .card p { font-size: 14px; margin: 9px 0 15px; max-width: 32ch; }
 .card a { margin-top: auto; align-self: start; display: inline-flex; align-items: center; min-height: 44px; padding-inline: 12px; border-radius: 7px; border: 1px solid var(--line); font-size: 13px; font-weight: 700; }
 .card a:hover { background: var(--mint); }
@@ -139,8 +146,10 @@ form select { appearance: none; cursor: pointer; }
   .wrap { width: calc(100% - 40px); }
   .nav { flex-wrap: wrap; gap: 12px; padding: 12px 0; }
   .nav nav { order: 1; width: 100%; justify-content: center; border-top: 1px solid var(--line); padding-top: 12px; }
-  .hero-inner { grid-template-columns: 1fr; gap: 32px; }
-  .hero-visual img { aspect-ratio: 16 / 9; }
+  .hero-inner { align-items: end; min-height: min(820px, max(650px, 91svh)); padding-block: 285px 44px; }
+  .hero-copy { width: 100%; max-width: 560px; }
+  .hero-visual img { right: 0; width: 100%; object-position: center 0; }
+  .hero-visual::after { background: linear-gradient(180deg, transparent 23%, #0c181729 37%, #0c1817d6 57%, #0c1817 91%); }
   .cards { grid-template-columns: repeat(2, 1fr); }
   .faq, .contact-grid { grid-template-columns: 1fr; }
   .footer-grid, .footer-base { grid-template-columns: 1fr; }
@@ -148,7 +157,6 @@ form select { appearance: none; cursor: pointer; }
 }
 @media (max-width: 500px) {
   .hero h1 { font-size: clamp(41px, 10vw, 50px); }
-  .hero-visual { border-radius: 14px; }
   .heading { display: block; }
   .heading > p { margin-top: 12px; }
   .cards, .process ol { grid-template-columns: 1fr; }
