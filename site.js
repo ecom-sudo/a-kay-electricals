@@ -38,7 +38,7 @@ form.addEventListener('submit', async (event) => {
   }
 
   draft.value = [
-    'Hello A-Kay Electricals, I’d like to enquire about an electrical job.',
+    'Hello A-Kay Electrics, I’d like to enquire about an electrical job.',
     'Service: ' + service.value,
     'Postcode: ' + postcode,
     'Job details: ' + job,

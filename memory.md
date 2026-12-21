@@ -17,4 +17,6 @@ A-Kay Electricals Ltd needs a residential services website. Confirm business con
 
 - Use the owner-supplied electrician and charger photograph as the full-bleed hero. Use illustrative photographic previews for the existing service cards. Avoid directional arrow icons.
 - Keep A-Kay Electrics Limited and Registration 13523520 on separate footer lines.
-- Confirm the trading name, coverage, credentials, insurance, guarantees, domestic and commercial service scope, charges, availability and booking routes before expanding website copy or adding structured service and booking data. The current enquiry tool prepares a copyable enquiry locally.
+- Companies House records A-KAY ELECTRICS LTD, registration 13523520, incorporated 21 July 2021. The owner supplied 10+ years of industry experience, OZEV authorisation and coverage across Maidstone ME14–ME17, Medway (Rochester, Chatham, Gillingham and Rainham), Tonbridge, Sevenoaks and Swale.
+- The owner supplied the domestic and commercial service lists and pricing published on the homepage. £75 standard first hour, £55 per subsequent hour in 30-minute increments, £150 out-of-hours first hour, and starting prices of £150/£180 for domestic EICRs, £480 for consumer units, £850 for home EV chargers and £4,200 for a 3–4 bedroom full rewire.
+- The enquiry tool prepares a copyable enquiry locally. A direct booking route, response targets, insurance amount, workmanship guarantee and additional accreditation evidence remain open.

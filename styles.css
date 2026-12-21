@@ -92,6 +92,19 @@ h3 { font-size: 23px; letter-spacing: -.04em; line-height: 1.2; font-weight: 800
 .card p { font-size: 14px; margin: 9px 0 15px; max-width: 32ch; }
 .card a { margin-top: auto; align-self: start; display: inline-flex; align-items: center; min-height: 44px; padding-inline: 12px; border-radius: 7px; border: 1px solid var(--line); font-size: 13px; font-weight: 700; }
 .card a:hover { background: var(--mint); }
+.service-band { background: var(--mist); }
+.service-details > p:not(.eyebrow) { color: var(--muted); max-width: 72ch; margin-top: 18px; }
+.service-details p a, .faq p a { color: var(--green); text-decoration: underline; text-underline-offset: .18em; }
+.service-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 34px; margin: 32px 0 0; }
+.service-list > div { border-top: 1px solid var(--line); padding: 17px 0; }
+.service-list dt { font: 800 21px var(--display); }
+.service-list dd { margin: 8px 0 0; line-height: 1.65; color: var(--muted); }
+.price-list { max-width: 900px; margin-block: 28px 0; }
+.price-list > div { display: grid; grid-template-columns: 1fr 1.1fr; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
+.price-list > div:last-child { border-bottom: 1px solid var(--line); }
+.price-list dt { font-weight: 700; }
+.price-list dd { color: var(--muted); margin: 0; }
+.service-details > .button { margin-top: 22px; }
 .process { background: var(--mist); }
 .process .eyebrow, .faq .eyebrow { color: var(--violet); }
 .process ol { margin: 38px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; counter-reset: steps; }
@@ -145,7 +158,7 @@ form select { appearance: none; cursor: pointer; }
 @media (max-width: 780px) {
   .wrap { width: calc(100% - 40px); }
   .nav { flex-wrap: wrap; gap: 12px; padding: 12px 0; }
-  .nav nav { order: 1; width: 100%; justify-content: center; border-top: 1px solid var(--line); padding-top: 12px; }
+  .nav nav { order: 1; width: 100%; justify-content: center; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 12px; }
   .hero-inner { align-items: end; min-height: min(820px, max(650px, 91svh)); padding-block: 285px 44px; }
   .hero-copy { width: 100%; max-width: 560px; }
   .hero-visual img { right: 0; width: 100%; object-position: center 0; }
@@ -160,6 +173,8 @@ form select { appearance: none; cursor: pointer; }
   .heading { display: block; }
   .heading > p { margin-top: 12px; }
   .cards, .process ol { grid-template-columns: 1fr; }
+  .service-list, .price-list > div { grid-template-columns: 1fr; }
+  .price-list > div { gap: 4px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

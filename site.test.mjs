@@ -6,6 +6,16 @@ import worker from './turnstile-worker.mjs';
 const html = await readFile(new URL('index.html', import.meta.url), 'utf8');
 const css = await readFile(new URL('styles.css', import.meta.url), 'utf8');
 
+test('structured electrical service prices are also visible on the homepage', () => {
+  const [, data] = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  const business = JSON.parse(data);
+  assert.equal(business.identifier, '13523520');
+  for (const entry of business.hasOfferCatalog.itemListElement) {
+    const amount = entry.price ?? entry.priceSpecification?.minPrice;
+    if (amount) assert.ok(html.includes('£' + Number(amount).toLocaleString('en-GB')));
+  }
+});
+
 test('the Turnstile verifier rejects missing configuration and unapproved origins', async () => {
   const allowedOrigin = 'https://example.com';
   const request = new Request('https://verify.example.com', {

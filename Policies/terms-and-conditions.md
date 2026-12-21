@@ -18,7 +18,7 @@ Payment is due at the end of the agreed work. If we need to order items costing 
 
 ## Cancellation and attendance
 
-[Confirm domestic and commercial booking, rescheduling and no-access terms, plus standard and emergency or out-of-hours call-out charges.]
+Standard call-outs are £75 including attendance and the first hour of diagnostics. Additional labour is £55 per hour, billed in 30-minute increments. Emergency call-outs on evenings, weekends and bank holidays are £150 for the first hour, subject to availability. [Confirm domestic and commercial booking, rescheduling and no-access terms.]
 
 Where the Consumer Contracts Regulations give a domestic customer a cancellation right for a service contract made at a distance or away from our business premises, the usual cancellation period is 14 days from the day after the contract is made. If you want work to begin in that period, we will obtain the required express request and explain any payment due for work completed if you cancel. If the service is fully performed, statutory cancellation rights cease only where the applicable conditions are met. The urgent repair exception applies only to work and parts covered by the specific statutory exception. These terms preserve your statutory consumer rights.
 
