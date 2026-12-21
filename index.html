@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a17">
+  <meta name="description" content="A-Kay Electricals Ltd provides residential electrical services, from lighting and repairs to rewiring and home EV charging.">
+  <title>A-Kay Electricals | Residential Electrical Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="A-Kay Electricals home"><span class="brand-mark" aria-hidden="true"></span><span>A-KAY <small>ELECTRICALS</small></span></a>
+      <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#process">How it works</a><a href="#faq">FAQs</a></nav>
+      <a class="button dark small" href="#contact">Plan a job <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> RESIDENTIAL ELECTRICAL SERVICES</p>
+          <h1>Good work.<br><em>Better powered.</em></h1>
+          <p class="lede">Electrical work for the way you live. From a light that won’t switch on to a full home rewire.</p>
+          <div class="actions"><a class="button mint" href="#contact">Plan an electrical job <span aria-hidden="true">↗</span></a><a class="button ghost" href="#services">Explore services <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="hero-note"><span></span> A-KAY ELECTRICALS LTD</div>
+      </div>
+    </section>
+    <section class="section wrap" id="services">
+      <div class="heading"><div><p class="eyebrow green"><span></span> OUR SERVICES</p><h2>What can we help with?</h2></div><p>Repairs, installations and upgrades for your home.</p></div>
+      <div class="cards">
+        <article class="card"><span class="symbol" aria-hidden="true">ϟ</span><h3>Fault finding &amp; repairs</h3><p>Get to the bottom of tripping circuits, lost power and fittings that have stopped working.</p><a href="#contact" data-service="Fault finding and repairs" aria-label="Plan a fault finding or repair job">↗</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">✺</span><h3>Lighting &amp; sockets</h3><p>Add sockets where you need them and update lighting indoors or out.</p><a href="#contact" data-service="Lighting and sockets" aria-label="Plan a lighting or sockets job">↗</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">▤</span><h3>Consumer units</h3><p>Discuss replacing an older fuse box or upgrading your existing consumer unit.</p><a href="#contact" data-service="Consumer units" aria-label="Plan a consumer unit job">↗</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">⌘</span><h3>Full &amp; partial rewires</h3><p>Plan wiring for a renovation, extension or whole-home upgrade.</p><a href="#contact" data-service="Full or partial rewire" aria-label="Plan a rewiring job">↗</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">◎</span><h3>Electrical inspections</h3><p>Discuss an Electrical Installation Condition Report (EICR) for your property.</p><a href="#contact" data-service="Electrical inspection" aria-label="Plan an electrical inspection">↗</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">⊞</span><h3>Home EV charging</h3><p>Plan a charger location and installation that works with your driveway and home.</p><a href="#contact" data-service="Home EV charging" aria-label="Plan a home EV charging job">↗</a></article>
+      </div>
+    </section>
+    <section class="process" id="process">
+      <div class="section wrap">
+        <p class="eyebrow green"><span></span> HOW IT WORKS</p><h2>From first enquiry to finish.</h2>
+        <ol><li><h3>Tell us about the job</h3><p>Describe what you’re planning, where the work is and when you’d like to start.</p></li><li><h3>Agree the scope</h3><p>We discuss what’s involved, whether a visit is needed and what the work will cost.</p></li><li><h3>Arrange the work</h3><p>Once the scope is agreed, we arrange a date and talk through what to expect on the day.</p></li></ol>
+      </div>
+    </section>
+    <section class="section wrap faq" id="faq">
+      <div><p class="eyebrow green"><span></span> COMMON QUESTIONS</p><h2>Before you book.</h2></div>
+      <div>
+        <details><summary>Can I ask about a small job?</summary><p>Yes. You can enquire about one fitting, a socket move or a fault as well as larger projects.</p></details>
+        <details><summary>What should I include in a quote enquiry?</summary><p>Include your postcode, a short description of the work and your preferred timing. Photos can help when you discuss the job.</p></details>
+        <details><summary>Will the work need a site visit first?</summary><p>It depends on the job. Existing wiring, access and the scope of an upgrade can make a visit useful before pricing the work.</p></details>
+        <details><summary>How do I check if you cover my area?</summary><p>Include your postcode when you enquire so coverage and availability can be confirmed.</p></details>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="section wrap contact-grid">
+        <div><p class="eyebrow"><span></span> PLAN YOUR PROJECT</p><h2>Let’s talk electrics.</h2><p>Put together the details for your enquiry. Include any access requirements or dates that matter.</p></div>
+        <form id="enquiry">
+          <label for="service">Service</label>
+          <select id="service" name="service" required><option value="">Choose a service</option><option>Fault finding and repairs</option><option>Lighting and sockets</option><option>Consumer units</option><option>Full or partial rewire</option><option>Electrical inspection</option><option>Home EV charging</option><option>Something else</option></select>
+          <label for="postcode">Postcode</label><input id="postcode" name="postcode" autocomplete="postal-code" maxlength="12" required>
+          <label for="job">What do you need help with?</label><textarea id="job" name="job" rows="4" maxlength="1500" required></textarea>
+          <button class="button mint" type="submit">Prepare enquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-note">This creates a draft you can copy and share.</p>
+          <div id="draft-panel" hidden><label for="draft">Your enquiry draft</label><textarea id="draft" rows="6" readonly></textarea><button id="copy" class="button ghost" type="button">Copy draft</button></div>
+          <p id="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <div class="footer-grid">
+      <div><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"></span><span>A-KAY <small>ELECTRICALS</small></span></a><p>Residential electrical services.</p></div>
+      <div><h2>Explore</h2><a href="#services">Services</a><a href="#process">How it works</a></div>
+      <div><h2>Get started</h2><a href="#faq">FAQs</a><a href="#contact">Plan a job</a></div>
+    </div>
+    <div class="footer-base"><span>© A-Kay Electricals Ltd</span><a href="#home">Back to top ↑</a></div>
+  </div></footer>
+</body>
+</html>
