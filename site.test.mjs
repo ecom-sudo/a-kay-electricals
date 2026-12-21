@@ -14,7 +14,7 @@ test('every navigation link has a page target', () => {
 
 test('the page and stylesheet reference available local files', async () => {
   const references = [
-    ...html.matchAll(/(?:href|src)="([\w-]+\.(?:css|js))"/g),
+    ...html.matchAll(/(?:href|src)="([\w/-]+\.(?:css|js|jpg))"/g),
     ...css.matchAll(/url\("([^"]+)"\)/g),
   ];
   assert.ok(references.length >= 3);
