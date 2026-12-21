@@ -27,3 +27,18 @@ test('each service card can preselect the same service in the enquiry form', () 
     assert.ok(options.has(service), service);
   }
 });
+
+test('the footer links to five complete policy pages', async () => {
+  const links = [...html.matchAll(/href="(Policies\/[\w-]+\.html)"/g)];
+  assert.equal(new Set(links.map(([, path]) => path)).size, 5);
+  assert.match(html, /All rights reserved\./);
+
+  await Promise.all(links.map(async ([, path]) => {
+    const page = await readFile(new URL(path, import.meta.url), 'utf8');
+    assert.match(page, /<h1>[^<]+<\/h1>/);
+    assert.match(page, /A-KAY ELECTRICS LTD/);
+    assert.match(page, /Version 1\.0/);
+    assert.match(page, /<time datetime="2026-12-26">/);
+    assert.match(page, /aria-current="page"/);
+  }));
+});

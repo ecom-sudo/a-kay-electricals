@@ -7,6 +7,11 @@ const pages = {
   '/styles.css': ['styles.css', 'text/css; charset=utf-8'],
   '/site.js': ['site.js', 'text/javascript; charset=utf-8'],
   '/assets/house.jpg': ['assets/house.jpg', 'image/jpeg'],
+  '/Policies/privacy-policy.html': ['Policies/privacy-policy.html', 'text/html; charset=utf-8'],
+  '/Policies/terms-and-conditions.html': ['Policies/terms-and-conditions.html', 'text/html; charset=utf-8'],
+  '/Policies/cookie-policy.html': ['Policies/cookie-policy.html', 'text/html; charset=utf-8'],
+  '/Policies/modern-slavery-policy.html': ['Policies/modern-slavery-policy.html', 'text/html; charset=utf-8'],
+  '/Policies/website-terms-of-use.html': ['Policies/website-terms-of-use.html', 'text/html; charset=utf-8'],
 };
 
 createServer((request, response) => {
