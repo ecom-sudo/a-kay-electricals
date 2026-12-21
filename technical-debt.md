@@ -2,6 +2,8 @@
 
 Connect quote delivery once the business provides an approved contact or endpoint. The form currently prepares a copyable enquiry on the visitor's device.
 
+Provision a new free Cloudflare Turnstile widget and deploy the verifier when Cloudflare account access is available. Update the privacy and cookie disclosures with the active integration details when it goes live.
+
 ## Policy publication
 
 - [ ] Confirm business email, phone and public URL, the official trading name, and whether Version 1.0 is correct.

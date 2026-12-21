@@ -83,7 +83,7 @@ h3 { font-size: 23px; letter-spacing: -.04em; line-height: 1.2; font-weight: 800
 .card:has([data-service="Home EV charging"]) { background: linear-gradient(145deg, #fff 35%, var(--green-wash)); border-color: #a7dfcb; }
 .card:has([data-service="Home EV charging"]) .symbol { background: var(--mint); box-shadow: 0 0 16px #00df9340; }
 .card p { font-size: 14px; margin: 9px 0 15px; max-width: 32ch; }
-.card a { margin-top: auto; align-self: end; display: grid; place-items: center; height: 44px; width: 44px; border-radius: 50%; border: 1px solid var(--line); }
+.card a { margin-top: auto; align-self: start; display: inline-flex; align-items: center; min-height: 44px; padding-inline: 12px; border-radius: 7px; border: 1px solid var(--line); font-size: 13px; font-weight: 700; }
 .card a:hover { background: var(--mint); }
 .process { background: var(--mist); }
 .process .eyebrow, .faq .eyebrow { color: var(--violet); }
@@ -96,8 +96,8 @@ h3 { font-size: 23px; letter-spacing: -.04em; line-height: 1.2; font-weight: 800
 .faq details:last-child { border-bottom: 1px solid var(--line); }
 .faq summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 2px 22px 0; list-style: none; font-weight: 700; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: ""; width: 9px; height: 9px; flex: none; border: solid currentColor; border-width: 0 2px 2px 0; rotate: 45deg; }
-.faq details[open] summary::after { rotate: 225deg; }
+.faq summary::after { content: "+"; flex: none; font-size: 21px; font-weight: 500; }
+.faq details[open] summary::after { content: "−"; }
 .faq details[open] summary { color: var(--green); }
 .faq details p { padding: 0 0 18px; }
 .contact { background: radial-gradient(ellipse at 12% 85%, #d3f8e9, transparent 65%), linear-gradient(135deg, #f2edf9, #f5f7f8 66%, #edf9f4); }
@@ -107,6 +107,8 @@ form { border: 1px solid var(--line); border-radius: 12px; background: var(--pap
 form label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px; }
 form select, form input, form textarea { display: block; width: 100%; color: var(--ink); background: #f8f9fa; border-radius: 6px; border: 1px solid var(--line); padding: 11px; margin-bottom: 15px; }
 form textarea { resize: vertical; }
+form select { appearance: none; cursor: pointer; }
+#enquiry-verification:not([hidden]) { margin-bottom: 15px; }
 .form-note, #status { margin-top: 12px; font-size: 13px; }
 #draft-panel { margin-top: 20px; }
 .footer { border-top: 1px solid #bee8d8; background: #f7f8fa; color: var(--ink); padding-block: clamp(32px, 5vw, 64px) 28px; }

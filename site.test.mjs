@@ -1,9 +1,21 @@
 import { access, readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import worker from './turnstile-worker.mjs';
 
 const html = await readFile(new URL('index.html', import.meta.url), 'utf8');
 const css = await readFile(new URL('styles.css', import.meta.url), 'utf8');
+
+test('the Turnstile verifier rejects missing configuration and unapproved origins', async () => {
+  const allowedOrigin = 'https://example.com';
+  const request = new Request('https://verify.example.com', {
+    method: 'POST',
+    headers: { Origin: allowedOrigin },
+    body: 'test-token',
+  });
+  assert.equal((await worker.fetch(request, { SITE_ORIGIN: 'https://other.example' })).status, 403);
+  assert.equal((await worker.fetch(request, { SITE_ORIGIN: allowedOrigin })).status, 503);
+});
 
 test('every navigation link has a page target', () => {
   const targets = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));

@@ -1,8 +1,14 @@
+import { mountVerification, verifyEnquiry } from './turnstile.js';
+
 const form = document.querySelector('#enquiry');
 const service = document.querySelector('#service');
 const draft = document.querySelector('#draft');
 const panel = document.querySelector('#draft-panel');
 const status = document.querySelector('#status');
+const submit = form.querySelector('button[type="submit"]');
+mountVerification(document.querySelector('#enquiry-verification'), (message) => {
+  status.textContent = message;
+});
 
 document.querySelectorAll('[data-service]').forEach((link) => {
   link.addEventListener('click', () => {
@@ -10,7 +16,7 @@ document.querySelectorAll('[data-service]').forEach((link) => {
   });
 });
 
-form.addEventListener('submit', (event) => {
+form.addEventListener('submit', async (event) => {
   event.preventDefault();
   const fields = new FormData(form);
   const postcode = fields.get('postcode').trim().toUpperCase();
@@ -19,6 +25,16 @@ form.addEventListener('submit', (event) => {
     status.textContent = 'Enter your postcode and describe the job.';
     form.elements.namedItem(postcode ? 'job' : 'postcode').focus();
     return;
+  }
+
+  submit.disabled = true;
+  try {
+    await verifyEnquiry(fields.get('cf-turnstile-response'));
+  } catch (error) {
+    status.textContent = error.message;
+    return;
+  } finally {
+    submit.disabled = false;
   }
 
   draft.value = [

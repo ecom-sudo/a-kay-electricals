@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <script src="site.js" type="module"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -18,7 +18,7 @@
     <div class="wrap nav">
       <a class="brand" href="#home" aria-label="A-Kay Electricals home"><span class="brand-mark" aria-hidden="true"></span><span>A-KAY <small>ELECTRICALS</small></span></a>
       <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#process">How it works</a><a href="#faq">FAQs</a></nav>
-      <a class="button dark small" href="#contact">Plan a job <span aria-hidden="true">↗</span></a>
+      <a class="button dark small" href="#contact">Plan a job</a>
     </div>
   </header>
   <main id="main">
@@ -28,20 +28,20 @@
           <p class="eyebrow"><span></span> RESIDENTIAL ELECTRICAL SERVICES</p>
           <h1>Good work.<br><em>Better powered.</em></h1>
           <p class="lede">Electrical work for the way you live. From a light that won’t switch on to a full home rewire.</p>
-          <div class="actions"><a class="button mint" href="#contact">Plan an electrical job <span aria-hidden="true">↗</span></a><a class="button ghost" href="#services">Explore services <span aria-hidden="true">↓</span></a></div>
+          <div class="actions"><a class="button mint" href="#contact">Plan an electrical job</a><a class="button ghost" href="#services">Explore services</a></div>
         </div>
-        <div class="hero-visual"><img src="assets/house.jpg" width="1536" height="1024" alt=""></div>
+        <div class="hero-visual"><img src="assets/ev-charging.jpg" width="1536" height="1024" alt=""></div>
       </div>
     </section>
     <section class="section wrap" id="services">
       <div class="heading"><div><p class="eyebrow green"><span></span> OUR SERVICES</p><h2>What can we help with?</h2></div><p>Repairs, installations and upgrades for your home.</p></div>
       <div class="cards">
-        <article class="card"><span class="symbol" aria-hidden="true">ϟ</span><h3>Fault finding &amp; repairs</h3><p>Get to the bottom of tripping circuits, lost power and fittings that have stopped working.</p><a href="#contact" data-service="Fault finding and repairs" aria-label="Plan a fault finding or repair job">↗</a></article>
-        <article class="card"><span class="symbol" aria-hidden="true">✺</span><h3>Lighting &amp; sockets</h3><p>Add sockets where you need them and update lighting indoors or out.</p><a href="#contact" data-service="Lighting and sockets" aria-label="Plan a lighting or sockets job">↗</a></article>
-        <article class="card"><span class="symbol" aria-hidden="true">▤</span><h3>Consumer units</h3><p>Discuss replacing an older fuse box or upgrading your existing consumer unit.</p><a href="#contact" data-service="Consumer units" aria-label="Plan a consumer unit job">↗</a></article>
-        <article class="card"><span class="symbol" aria-hidden="true">⌘</span><h3>Full &amp; partial rewires</h3><p>Plan wiring for a renovation, extension or whole-home upgrade.</p><a href="#contact" data-service="Full or partial rewire" aria-label="Plan a rewiring job">↗</a></article>
-        <article class="card"><span class="symbol" aria-hidden="true">◎</span><h3>Electrical inspections</h3><p>Discuss an Electrical Installation Condition Report (EICR) for your property.</p><a href="#contact" data-service="Electrical inspection" aria-label="Plan an electrical inspection">↗</a></article>
-        <article class="card"><span class="symbol" aria-hidden="true">⊞</span><h3>Home EV charging</h3><p>Plan a charger location and installation that works with your driveway and home.</p><a href="#contact" data-service="Home EV charging" aria-label="Plan a home EV charging job">↗</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">ϟ</span><h3>Fault finding &amp; repairs</h3><p>Get to the bottom of tripping circuits, lost power and fittings that have stopped working.</p><a href="#contact" data-service="Fault finding and repairs" aria-label="Plan a fault finding or repair job">Plan this job</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">✺</span><h3>Lighting &amp; sockets</h3><p>Add sockets where you need them and update lighting indoors or out.</p><a href="#contact" data-service="Lighting and sockets" aria-label="Plan a lighting or sockets job">Plan this job</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">▤</span><h3>Consumer units</h3><p>Discuss replacing an older fuse box or upgrading your existing consumer unit.</p><a href="#contact" data-service="Consumer units" aria-label="Plan a consumer unit job">Plan this job</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">⌘</span><h3>Full &amp; partial rewires</h3><p>Plan wiring for a renovation, extension or whole-home upgrade.</p><a href="#contact" data-service="Full or partial rewire" aria-label="Plan a rewiring job">Plan this job</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">◎</span><h3>Electrical inspections</h3><p>Discuss an Electrical Installation Condition Report (EICR) for your property.</p><a href="#contact" data-service="Electrical inspection" aria-label="Plan an electrical inspection">Plan this job</a></article>
+        <article class="card"><span class="symbol" aria-hidden="true">⊞</span><h3>Home EV charging</h3><p>Plan a charger location and installation that works with your driveway and home.</p><a href="#contact" data-service="Home EV charging" aria-label="Plan a home EV charging job">Plan this job</a></article>
       </div>
     </section>
     <section class="process" id="process">
@@ -67,7 +67,8 @@
           <select id="service" name="service" required><option value="">Choose a service</option><option>Fault finding and repairs</option><option>Lighting and sockets</option><option>Consumer units</option><option>Full or partial rewire</option><option>Electrical inspection</option><option>Home EV charging</option><option>Something else</option></select>
           <label for="postcode">Postcode</label><input id="postcode" name="postcode" autocomplete="postal-code" maxlength="12" required>
           <label for="job">What do you need help with?</label><textarea id="job" name="job" rows="4" maxlength="1500" required></textarea>
-          <button class="button mint" type="submit">Prepare enquiry <span aria-hidden="true">↗</span></button>
+          <div id="enquiry-verification" hidden></div>
+          <button class="button mint" type="submit">Prepare enquiry</button>
           <p class="form-note">This creates a draft you can copy and share.</p>
           <div id="draft-panel" hidden><label for="draft">Your enquiry draft</label><textarea id="draft" rows="6" readonly></textarea><button id="copy" class="button ghost" type="button">Copy draft</button></div>
           <p id="status" role="status"></p>
@@ -83,14 +84,14 @@
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
         <div><h2>Explore</h2><ul><li><a href="#services">Services</a></li><li><a href="#process">How it works</a></li><li><a href="#faq">FAQs</a></li></ul></div>
-        <div><h2>Contact</h2><ul><li><a href="#contact">Plan an electrical job</a></li><li><a href="#home">Back to top ↑</a></li></ul></div>
+        <div><h2>Contact</h2><ul><li><a href="#contact">Plan an electrical job</a></li><li><a href="#home">Back to top</a></li></ul></div>
       </nav>
     </div>
     <div class="footer-base">
       <div class="footer-company">
-        <p>A-KAY ELECTRICS LTD · Company No. 13523520</p>
+        <p>A-Kay Electrics Limited · Company Registration No. 13523520</p>
         <p>Albany St, Maidstone, ME14 5AJ</p>
-        <p>© 2026 A-KAY ELECTRICS LTD. All rights reserved.</p>
+        <p>© 2026. All rights reserved.</p>
       </div>
       <nav aria-label="Policies"><ul class="footer-policies">
         <li><a href="Policies/privacy-policy.html">Privacy Policy</a></li>
