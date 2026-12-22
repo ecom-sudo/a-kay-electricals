@@ -6,6 +6,14 @@ import worker from './turnstile-worker.mjs';
 const html = await readFile(new URL('index.html', import.meta.url), 'utf8');
 const css = await readFile(new URL('styles.css', import.meta.url), 'utf8');
 
+test('the shared stylesheet uses only the approved accents and black and white', () => {
+  const approved = new Set(['#36f361', '#3689f3', '#f33689', '#000', '#000000', '#fff', '#ffffff']);
+  for (const [hex] of css.matchAll(/#[\da-f]{3,8}\b/gi)) {
+    const base = hex.length === 9 ? hex.slice(0, 7) : hex;
+    assert.ok(approved.has(base.toLowerCase()), `Unexpected colour: ${hex}`);
+  }
+});
+
 test('structured electrical service prices are also visible on the homepage', () => {
   const [, data] = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   const business = JSON.parse(data);

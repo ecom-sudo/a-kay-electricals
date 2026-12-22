@@ -15,7 +15,7 @@ A-Kay Electricals Ltd needs a residential services website. Confirm business con
 
 ## Website content and design
 
-- Owner-approved palette: primary `#36F361`, secondary `#3689F3`, third `#F33689`. Keep the exact colours in `styles.css` and use darker shades for small text on light backgrounds.
+- Owner-approved palette: primary `#36F361`, secondary `#3689F3`, third `#F33689`. Use the exact accent colours in `styles.css`, with black and white for text and surfaces.
 
 - Use the owner-supplied electrician and charger photograph as the full-bleed hero. Use illustrative photographic previews for the existing service cards. Avoid directional arrow icons.
 - Keep A-Kay Electrics Limited and Registration 13523520 on separate footer lines.
