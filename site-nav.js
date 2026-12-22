@@ -8,9 +8,17 @@ function closeDesktopMenus(except) {
   }
 }
 
+for (const group of document.querySelectorAll('.menu-group')) {
+  const summary = group.querySelector('summary');
+  const updateExpanded = () => summary.setAttribute('aria-expanded', String(group.open));
+  updateExpanded();
+  group.addEventListener('toggle', updateExpanded);
+}
+
 trigger.addEventListener('click', () => drawer.showModal());
 drawer.addEventListener('click', (event) => {
-  if (event.target === drawer || event.target.closest('a')) drawer.close();
+  const link = event.target.closest('a');
+  if (event.target === drawer || link) drawer.close();
 });
 drawer.addEventListener('close', () => trigger.focus({ preventScroll: true }));
 

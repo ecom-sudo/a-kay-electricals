@@ -8,7 +8,7 @@ Use only **General Sans** and **Satoshi** as named website fonts. Load the appro
 
 | Element | Family | Weight | Desktop | Mobile | Styling |
 | --- | --- | --- | --- | --- | --- |
-| H1 | General Sans | 700 | 48–56px | 34–38px | Tracking −0.02em and line height 1.1 |
+| H1 | General Sans | 700 | 48–56px | 34–38px, except below 480px | Tracking −0.02em and line height 1.1 |
 | H2 | General Sans | 600 | 32–36px | 26–28px | Tracking −0.015em and line height 1.2 |
 | H3 and service card titles | General Sans | 600 | 22–24px | 20px | Normal tracking and line height 1.3 |
 | Eyebrows and badges | Satoshi | 700 | 12px | 11–12px | Uppercase and tracking 0.10em |
@@ -18,3 +18,5 @@ Use only **General Sans** and **Satoshi** as named website fonts. Load the appro
 | Captions and legal | Satoshi | 500 | 13–14px | 13px | Use for form notes, footer disclosures and policy metadata |
 
 Use the mobile scale at widths up to 780px. Request General Sans 600/700 and Satoshi 400/500/700 through Fontshare.
+
+Below 480px, the approved H1 size is `clamp(1.75rem, 6vw, 3rem)` with word wrapping to keep long headings within the viewport. Desktop and wider mobile sizes follow the table.

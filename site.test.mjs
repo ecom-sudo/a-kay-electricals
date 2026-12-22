@@ -46,7 +46,7 @@ test('the homepage preserves conversion sections and removes the stacked service
   assert.equal([...home.matchAll(/class="sector-card"/g)].length, 2);
   assert.equal([...home.matchAll(/class="project-card"/g)].length, 3);
   assert.doesNotMatch(home, /class="service-list"|class="card-preview"/);
-  assert.match(home, /id="enquiry"/);
+  assert.match(home, /id="quote-form"/);
   assert.match(home, /id="copy"/);
   assert.match(home, /id="mobile-menu"/);
   checkFaq(home, 6);
@@ -78,9 +78,23 @@ test('all 17 service pages provide three matching FAQs and an available enquiry 
     assert.ok(schema(html).some((node) => node['@type'] === 'Service'));
     checkFaq(html, 3);
     for (const section of pages[path].sections) assert.ok(html.includes(section.heading.replaceAll('&', '&amp;')));
-    assert.ok(html.includes('/?service=' + encodeURIComponent(label) + '#contact'));
+    assert.ok(html.includes('href="#contact"'));
+    assert.ok(html.includes('<option selected>' + label.replaceAll('&', '&amp;') + '</option>'));
     assert.ok(home.includes('<option>' + label.replaceAll('&', '&amp;') + '</option>'));
   }));
+});
+
+test('shared menus have chevrons and enquiry pages have one native service select', async () => {
+  for (const path of ['/', ...allRoutes.map((route) => route.path)]) {
+    const html = await (await fetch(origin + path)).text();
+    assert.equal([...html.matchAll(/class="menu-chevron" width="14" height="14"/g)].length, 4);
+    assert.match(html, /class="drawer-actions">\s*<a class="button mint" href="tel:\+447901868383">Call 07901 868383/);
+    assert.doesNotMatch(html, /role="listbox"|<summary>(?:Domestic|Commercial)\s*[+12]/);
+    if (site.legal.every((route) => route.path !== path)) {
+      assert.equal([...html.matchAll(/<form id="quote-form"/g)].length, 1, path);
+      assert.equal([...html.matchAll(/<select id="service"/g)].length, 1, path);
+    }
+  }
 });
 
 test('area and trust pages describe real coverage, projects and the buyer guide', async () => {

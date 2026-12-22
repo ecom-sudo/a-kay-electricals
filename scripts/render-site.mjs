@@ -1,6 +1,7 @@
 import { address, company, escape, homeFaqs, offers, pages, projects, readText, releaseDate, routes, site, url } from './site-data.mjs';
 import { footer, header } from './render-shell.mjs';
 import { about, whyUs } from './trust-content.mjs';
+import { enquiryForm } from './enquiry-form.mjs';
 
 const homeTemplate = await readText('index.html');
 const policies = new Map(await Promise.all(site.legal.map(async ({ path }) => {
@@ -40,10 +41,9 @@ function faqMarkup(questions) {
   return questions.map(({ q, a }) => `<details><summary>${escape(q)}</summary><p>${escape(a)}</p></details>`).join('\n');
 }
 
-function quoteActions(enquiry) {
-  const query = enquiry ? `?service=${encodeURIComponent(enquiry)}` : '';
+function quoteActions() {
   return `<div class="actions"><a class="button mint" href="tel:${company.telephone}">Call ${escape(company.phone)}</a>
-<a class="button ghost" href="/${query}#contact">Prepare a quote enquiry</a></div>`;
+<a class="button ghost" href="#contact">Prepare a quote enquiry</a></div>`;
 }
 
 function projectCards(count, preview = false) {
@@ -56,7 +56,7 @@ function projectCards(count, preview = false) {
     </article>`).join('')}</div>`;
 }
 
-function shell(path, title, description, body, schema) {
+function shell(path, title, description, body, schema, enquiry = '') {
   return `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -68,11 +68,12 @@ function shell(path, title, description, body, schema) {
   ${fontLinks}
   ${jsonLd(schema)}
   <script src="/site-nav.js" type="module"></script>
+  ${enquiry ? '<script src="/site.js" type="module"></script>' : ''}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  ${header(path)}
-  <main class="wrap section policy-content detail-page" id="main">${body}</main>
+  ${header(path, Boolean(enquiry))}
+  <main id="main"><div class="wrap section policy-content detail-page">${body}</div>${enquiry}</main>
   ${footer(path)}
 </body>
 </html>
@@ -93,10 +94,9 @@ function detail(path, page, kind) {
   const detailFaq = `<section id="faq"><h2>Frequently asked questions</h2>${faqMarkup(page.faqs)}</section>`;
   const postcode = page.postcodes ? `<p><strong>Local postcodes</strong> ${escape(page.postcodes)}. Call to confirm coverage and availability for your address.</p>` : '';
   const body = `<nav class="page-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a></nav>
-    <h1>${escape(page.heading)}</h1><p class="detail-intro">${escape(page.summary)}</p>${postcode}${quoteActions(page.enquiry)}
-    ${sectionMarkup(page.sections)}${pageExtras}${detailFaq}
-    <section><h2>Request a quote</h2><p>Written email quotes for planned work are free and valid for 14 days.</p>${quoteActions(page.enquiry)}</section>`;
-  return shell(path, page.title, page.description, body, [business, entity, faqNode(path, page.faqs)]);
+    <h1>${escape(page.heading)}</h1><p class="detail-intro">${escape(page.summary)}</p>${postcode}${quoteActions()}
+    ${sectionMarkup(page.sections)}${pageExtras}${detailFaq}`;
+  return shell(path, page.title, page.description, body, [business, entity, faqNode(path, page.faqs)], enquiryForm(page.enquiry));
 }
 
 function policyBlock(text) {
@@ -148,9 +148,8 @@ function homeSchema() {
 }
 
 export function renderHome() {
-  const options = [...site.domestic, ...site.commercial].map(({ label }) => `<option>${escape(label)}</option>`).join('');
   const areaLinks = site.areas.map(({ label, path }) => `<a class="button ghost" href="${path}">${label}</a>`).join('');
-  return homeTemplate.replace('<!-- HEADER -->', () => header('/'))
+  return homeTemplate.replace('<!-- HEADER -->', () => header('/', true))
     .replace('<!-- FOOTER -->', () => footer('/'))
     .replace('<!-- STRUCTURED_DATA -->', () => jsonLd(homeSchema()))
     .replace('<!-- SECTOR_GATEWAY -->', () => sectorGateway())
@@ -158,7 +157,7 @@ export function renderHome() {
     .replace('<!-- TRUST_BANNER -->', '<section class="trust-banner"><div class="section wrap"><h2>Why choose us vs. cowboy electricians?</h2><p>Check the trader’s credentials, agree the price in writing and ask what paperwork you’ll receive.</p><div class="actions"><a class="button dark" href="/why-us-vs-cowboy-electricians">Read the homeowner guide</a></div></div></section>')
     .replace('<!-- AREA_LINKS -->', () => `<nav class="wrap area-links" aria-label="Area guides">${areaLinks}</nav>`)
     .replace('<!-- FAQS -->', () => faqMarkup(homeFaqs))
-    .replace('<!-- SERVICE_OPTIONS -->', () => options);
+    .replace('<!-- ENQUIRY_FORM -->', () => enquiryForm());
 }
 
 export function renderRoute(path) {

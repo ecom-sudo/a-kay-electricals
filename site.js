@@ -1,14 +1,27 @@
 import { mountVerification, verifyEnquiry } from './turnstile.js';
 
-const form = document.querySelector('#enquiry');
+const form = document.querySelector('#quote-form');
 const service = document.querySelector('#service');
 const draft = document.querySelector('#draft');
 const panel = document.querySelector('#draft-panel');
 const status = document.querySelector('#status');
 const submit = form.querySelector('button[type="submit"]');
 const linkedService = new URLSearchParams(window.location.search).get('service');
-if ([...service.options].some((option) => option.value === linkedService)) {
-  service.value = linkedService;
+const oldServices = new Map([
+  ['Fault finding and repairs', 'Fault finding & emergency call-outs'],
+  ['Emergency call-out', 'Fault finding & emergency call-outs'],
+  ['Lighting and sockets', 'Indoor & outdoor lighting and SWA power'],
+  ['Consumer units', 'Consumer units & SPD'],
+  ['Full or partial rewire', 'Full & partial house rewires'],
+  ['Electrical inspection', 'Landlord & homebuyer EICRs'],
+  ['Home EV charging', 'Home EV charger installations'],
+  ['Smart controls and alarms', 'Smart heating & interlinked alarms'],
+  ['Solar PV and battery storage', 'Solar PV & battery storage'],
+  ['Commercial electrical work', 'Commercial EICRs & fixed-wire testing'],
+]);
+const selectedService = oldServices.get(linkedService) ?? linkedService;
+if ([...service.options].some((option) => option.value === selectedService)) {
+  service.value = selectedService;
 }
 mountVerification(document.querySelector('#enquiry-verification'), (message) => {
   status.textContent = message;

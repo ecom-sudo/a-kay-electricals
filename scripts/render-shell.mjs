@@ -9,10 +9,12 @@ function links(items, current) {
 }
 
 function group(label, items, current) {
-  return `<details class="menu-group"><summary>${label}</summary><ul>${links(items, current)}</ul></details>`;
+  return `<details class="menu-group"><summary>${label}
+    <svg class="menu-chevron" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="m3 5 4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </summary><ul>${links(items, current)}</ul></details>`;
 }
 
-export function header(current) {
+export function header(current, enquiry = false) {
   const groups = group('Domestic', domestic, current) + '\n' + group('Commercial', commercial, current);
   const directLinks = `<ul class="menu-links">${links(headerLinks, current)}</ul>`;
   const call = `<a class="button mint shell-call" href="tel:${company.telephone}">${escape(company.phone)}</a>`;
@@ -26,6 +28,10 @@ export function header(current) {
     <dialog class="mobile-menu" id="mobile-menu" aria-labelledby="menu-title">
       <div class="drawer-heading"><strong id="menu-title">Menu</strong><form method="dialog"><button class="drawer-close" aria-label="Close navigation" autofocus>Close</button></form></div>
       <nav aria-label="Mobile navigation">${groups}${directLinks}</nav>
+      <div class="drawer-actions">
+        <a class="button mint" href="tel:${company.telephone}">Call ${escape(company.phone)}</a>
+        <a class="button ghost" href="${enquiry ? '#contact' : '/#contact'}">Prepare a quote enquiry</a>
+      </div>
     </dialog>
   </header>`;
 }
