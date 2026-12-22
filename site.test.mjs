@@ -10,11 +10,11 @@ test('the homepage and policy pages load the approved web fonts', async () => {
   const links = [...html.matchAll(/href="(Policies\/[\w-]+\.html)"/g)];
   const pages = await Promise.all(links.map(([, path]) => readFile(new URL(path, import.meta.url), 'utf8')));
   for (const page of [html, ...pages]) {
-    assert.match(page, /api\.fontshare\.com\/v2\/css\?f%5B%5D=clash-display%40500%2C600&amp;display=swap/);
+    assert.match(page, /api\.fontshare\.com\/v2\/css\?f%5B%5D=general-sans%40600%2C700&amp;display=swap/);
     assert.match(page, /api\.fontshare\.com\/v2\/css\?f%5B%5D=satoshi%40400%2C500%2C700&amp;display=swap/);
     assert.doesNotMatch(page, /fonts\.googleapis\.com/);
   }
-  assert.match(css, /--display: "Clash Display"/);
+  assert.match(css, /--display: "General Sans"/);
   assert.match(css, /--body: Satoshi/);
 });
 
