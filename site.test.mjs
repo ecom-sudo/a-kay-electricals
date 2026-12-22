@@ -6,6 +6,20 @@ import worker from './turnstile-worker.mjs';
 const html = await readFile(new URL('index.html', import.meta.url), 'utf8');
 const css = await readFile(new URL('styles.css', import.meta.url), 'utf8');
 
+test('all linked service and area pages have canonical URLs and sitemap entries', async () => {
+  const sitemap = await readFile(new URL('sitemap.xml', import.meta.url), 'utf8');
+  const routes = new Set([...html.matchAll(/href="((?:services|areas)\/[\w-]+\.html)"/g)].map(([, path]) => path));
+  assert.equal(routes.size, 20);
+  await Promise.all([...routes].map(async (path) => {
+    const page = await readFile(new URL(path, import.meta.url), 'utf8');
+    const canonical = `https://main.dbve1hcxqxuj4.amplifyapp.com/${path}`;
+    assert.ok(page.includes(`rel="canonical" href="${canonical}"`));
+    assert.ok(sitemap.includes(`<loc>${canonical}</loc>`));
+    assert.equal([...page.matchAll(/<h1>/g)].length, 1);
+    assert.match(page, /href="tel:\+447901868383"/);
+  }));
+});
+
 test('the booking specification matches the public phone number and enquiry behaviour', async () => {
   const data = JSON.parse(await readFile(new URL('booking-spec.json', import.meta.url), 'utf8'));
   const [, schema] = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
@@ -88,9 +102,9 @@ test('the footer links to five complete policy pages', async () => {
   await Promise.all(links.map(async ([, path]) => {
     const page = await readFile(new URL(path, import.meta.url), 'utf8');
     assert.match(page, /<h1>[^<]+<\/h1>/);
-    assert.match(page, /A-KAY ELECTRICS LTD/);
+    assert.match(page, /A-Kay Electrics Ltd/);
     assert.match(page, /Version 1\.0/);
-    assert.match(page, /<time datetime="2026-12-26">/);
+    assert.match(page, /<time datetime="2026-12-22">/);
     assert.match(page, /aria-current="page"/);
   }));
 });

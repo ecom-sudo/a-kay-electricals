@@ -1,33 +1,33 @@
-# Terms and Conditions
+# Terms and Conditions of Business
 
-- **Company Name** A-KAY ELECTRICS LTD
-- **Version Number** Version 1.0 (pending confirmation)
-- **Date Published** 26 December 2026 (planned)
+- **Company Name** A-Kay Electrics Ltd (Company No. 13523520)
+- **Version Number** Version 1.0
+- **Date Published** 22 December 2026
 
-## Who these terms cover
+## Scope and quotes
 
-These terms apply to agreed electrical installation, maintenance, fault finding, inspection, testing, EICRs and call-outs at domestic and commercial premises. A-KAY ELECTRICS LTD is registered under company number 13523520. Postal address Albany St, Maidstone, ME14 5AJ. Email [contact email pending]. Telephone 07901 868383.
+These terms apply to domestic, commercial and industrial electrical work agreed with A-Kay Electrics Ltd. Planned work is quoted by email free of charge. Quotes are valid for 14 calendar days from issue. If we find hidden faults, unsafe conditions or structural obstructions outside the agreed scope, we explain the finding and agree any revised charges before carrying out additional work.
 
-## Quotes and changes
+## Call-out rates and payment
 
-We issue quotes by email. Quotes are valid for 14 days from issue unless the quote specifies a different period agreed with you. The accepted quote identifies the work and price. If we find hidden wiring defects, unsafe equipment or structural conditions outside the agreed scope, we will explain the finding and obtain approval for any additional price or schedule before carrying out additional work. Where safety requires it, we may stop work or leave the affected circuit isolated and explain the action taken.
+Standard attendance is £75 for the first hour, then £55 per hour in 30-minute increments. Standard hours are Monday to Friday 09:00–17:00 and Saturday 09:00–13:00. Out-of-hours emergency attendance is £150 for the first hour, subject to availability. We agree the applicable total charges before attendance or additional work.
 
-## Payment
+Payment is due on completion for domestic and commercial work. If specialist materials or equipment cost over £250, we tell you the deposit required before ordering.
 
-Payment is due at the end of the agreed work. If we need to order items costing more than £250, we require a deposit and will tell you how much before placing the order. [Confirm how the threshold is calculated, whether VAT applies, and any late-payment arrangements.]
+## Access, isolation and making good
 
-## Cancellation and attendance
+Provide clear and safe access to the equipment and work area, and tell us about known site hazards. Electrical work or testing may require a temporary interruption. Commercial clients should coordinate shutdown of affected IT, machinery and other sensitive systems before the agreed isolation window. Unless the quote includes final decorating, plastering, tiling or reinstatement of floor coverings, those works remain the client's responsibility.
 
-Standard call-outs are £75 including attendance and the first hour of diagnostics. Additional labour is £55 per hour, billed in 30-minute increments. Emergency call-outs on evenings, weekends and bank holidays are £150 for the first hour, subject to availability. [Confirm domestic and commercial booking, rescheduling and no-access terms.]
+## Standards and documentation
 
-Where the Consumer Contracts Regulations give a domestic customer a cancellation right for a service contract made at a distance or away from our business premises, the usual cancellation period is 14 days from the day after the contract is made. If you want work to begin in that period, we will obtain the required express request and explain any payment due for work completed if you cancel. If the service is fully performed, statutory cancellation rights cease only where the applicable conditions are met. The urgent repair exception applies only to work and parts covered by the specific statutory exception. These terms preserve your statutory consumer rights.
+We carry out work to the standards applicable to the agreed scope, including BS 7671, Part P of the Building Regulations in England where applicable, and relevant fire alarm or emergency lighting standards. We issue applicable reports, certificates and notifications for the work. Manufacturer warranties apply to supplied equipment according to their terms. Statutory consumer rights apply.
 
-## Access and electrical isolation
+## Cancellations and rescheduling
 
-Domestic customers must provide agreed access, tell us about known hazards and equipment that depends on power, clear the agreed work area and keep occupants and pets away from it. Commercial customers must nominate a site contact, provide agreed access, identify known hazards and critical loads, and coordinate inductions, permits, affected occupants and shutdown windows.
+For ordinary changes to an appointment, please call 07901 868383 and give at least 24 hours' notice. Where permitted by law, reasonable supplier charges for bespoke or non-returnable items already ordered may apply if disclosed and agreed.
 
-We agree isolation responsibilities before work starts. Electrical isolation, verification and restoration are carried out under a safe system of work by competent personnel. Where safe access or isolation cannot be established, the affected work may be suspended. Electrical work is undertaken to the applicable requirements of BS 7671 and, for work within scope in England, Part P of the Building Regulations. The agreed scope determines which installation certificates or inspection reports are issued. An EICR records the condition of the installation within its stated scope at the time of inspection.
+Where the Consumer Contracts Regulations apply to a domestic service booked at a distance or off premises, consumers normally have 14 days to cancel from the day after entering the contract. We obtain the required express request for work to begin during that period and explain any amount payable for work completed if you cancel. Rights may end after full performance where the statutory conditions are met. The urgent repair exception applies to the work and parts it covers. These terms preserve your statutory rights.
 
-## Workmanship and parts
+## Governing law
 
-[Confirm workmanship warranty period, exclusions, claims procedure and treatment of manufacturer warranties.] Any applicable warranty is additional to statutory consumer rights.
+The law of England and Wales applies, subject to any mandatory consumer protections.

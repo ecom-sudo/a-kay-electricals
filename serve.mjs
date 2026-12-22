@@ -7,6 +7,8 @@ const pages = {
   '/styles.css': ['styles.css', 'text/css; charset=utf-8'],
   '/site.js': ['site.js', 'text/javascript; charset=utf-8'],
   '/booking-spec.json': ['booking-spec.json', 'application/json; charset=utf-8'],
+  '/sitemap.xml': ['sitemap.xml', 'application/xml; charset=utf-8'],
+  '/robots.txt': ['robots.txt', 'text/plain; charset=utf-8'],
   '/turnstile.js': ['turnstile.js', 'text/javascript; charset=utf-8'],
   '/turnstile-config.js': ['turnstile-config.js', 'text/javascript; charset=utf-8'],
   '/assets/ak-zappi-hero.jpg': ['assets/ak-zappi-hero.jpg', 'image/jpeg'],
@@ -20,13 +22,21 @@ const pages = {
 
 createServer((request, response) => {
   const path = new URL(request.url, 'http://localhost').pathname;
-  if (!Object.hasOwn(pages, path)) {
+  const entry = Object.hasOwn(pages, path) ? pages[path]
+    : /^\/(?:services|areas)\/[a-z0-9-]+\.html$/.test(path)
+      ? [path.slice(1), 'text/html; charset=utf-8']
+      : null;
+  if (!entry) {
     response.writeHead(404).end('Page not found');
     return;
   }
-  const [file, type] = pages[path];
+  const [file, type] = entry;
   const stream = createReadStream(new URL(file, import.meta.url));
-  stream.once('error', () => response.writeHead(500).end('Resource unavailable'));
+  stream.once('error', (error) => {
+    if (response.headersSent) response.destroy(error);
+    else if (error.code === 'ENOENT') response.writeHead(404).end('Page not found');
+    else response.writeHead(500).end('Resource unavailable');
+  });
   stream.once('open', () => {
     response.setHeader('Content-Type', type);
     stream.pipe(response);

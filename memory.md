@@ -7,13 +7,15 @@ A-Kay Electricals Ltd needs a residential services website. Confirm business con
 - Registered entity: A-KAY ELECTRICS LTD, company 13523520, confirmed against Companies House. Use the supplied postal address, Albany St, Maidstone, ME14 5AJ. Confirm the website trading name separately.
 - Domestic and commercial scope. Target publication date: 26 December 2026. Version 1.0 used provisionally.
 - The owner reported NICEIC, NAPIT, ECA, TrustMark and OZEV. Verify the exact membership, approval scope and evidence before publishing claims.
-- The owner confirmed the example data categories, use of AWS and Microsoft 365 and related entities, and a five-year retention period for customer records and certificates. Service-level details and cookie inventory are open.
+- The owner confirmed the example data categories, use of AWS and Microsoft 365 and related entities, and originally a five-year retention period. The 22 December 2026 policy update supersedes this with 12 months for unaccepted enquiries, six years for accepted quotes and invoices, and normally six years for electrical records, rising to ten years for major rewires and commercial fixed-wire work.
 - Quotes by email, valid 14 days. Payment at the end of the work. A deposit is required when items costing over £250 need to be ordered and is communicated to the customer.
 - Turnover is below £36 million as reported. Electrical supplies come from UK wholesalers. The Modern Slavery Policy records prospective supplier checks.
 - Radius Technology UK was named in connection with website IP. Confirm the rights and scope before publication.
 - Keep the [five policy files](Policies/) and [technical debt](technical-debt.md) current as decisions are confirmed. Google Drive project folder ID: 1cZLx8xD0yTMOziNdM2tClELM6jPjB3Le. Its Policies folder ID: 1cQvqtFv-qSyC1AHx5kNMO4JCEKN8M-sP.
 
 ## Website content and design
+
+- The December catalogue adds 16 dedicated service pages and four area guides for Medway, Tonbridge, Sevenoaks and Swale. Link them from the homepage and include them in the sitemap. Keep the verified Amplify hostname canonical while the supplied domain remains unresolved. The published policies use Version 1.0 and 22 December 2026.
 
 - Use a hazy white, approved pink and approved blue background for How it works, with solid pink step badges and white cards.
 

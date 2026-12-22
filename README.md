@@ -12,6 +12,8 @@ The footer links to five static policy pages in `Policies/`. When revising a pol
 
 The homepage contains the public electrician JSON-LD, and [booking-spec.json](booking-spec.json) lists telephone booking, business hours, service areas and guide rates. Update both when a published business detail changes.
 
+The homepage links to the 16 service pages in `services/` and four area guides in `areas/`. Keep the homepage links, service JSON-LD and `sitemap.xml` in sync when a route changes.
+
 ## Turnstile
 
 Create a managed widget for the live site hostname in Cloudflare Turnstile. Deploy `turnstile-worker.mjs` as a Cloudflare Worker with `SITE_ORIGIN` set to the exact website origin and `TURNSTILE_SECRET_KEY` stored as a Worker secret. Put only the public widget key and Worker URL in `turnstile-config.js`. Both values are needed to enable the widget. The Worker verifies the challenge token, hostname and action. The postcode and job details stay in the browser.

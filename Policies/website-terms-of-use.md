@@ -1,25 +1,23 @@
 # Website Terms of Use
 
-- **Company Name** A-KAY ELECTRICS LTD
-- **Version Number** Version 1.0 (pending confirmation)
-- **Date Published** 26 December 2026 (planned)
+- **Company Name** A-Kay Electrics Ltd (Company No. 13523520)
+- **Version Number** Version 1.0
+- **Date Published** 22 December 2026
 
-## Who operates the website
+## Use of the website
 
-The website is operated by A-KAY ELECTRICS LTD, company number 13523520. Postal address Albany St, Maidstone, ME14 5AJ. Website [public website URL pending]. Email [contact email pending]. Telephone 07901 868383.
+A-Kay Electrics Ltd (company number 13523520) operates this website. You can call us on 07901 868383 or write to Albany Street, Maidstone, Kent, ME14 5AJ.
 
-## Website information and enquiries
+Service details and prices describe the scope and guide rates. A price becomes agreed through a written quote and your acceptance. The enquiry tool prepares details for you to copy and share. It does not submit a booking or confirm attendance. Call to check availability or arrange an appointment.
 
-The website describes services for homes and commercial properties, including installation, maintenance, electrical inspections and fault finding. Any enquiry you prepare using the current website is a local draft for you to copy and share. A price or scope becomes an agreed instruction only through our written quotation and your acceptance under our Terms and Conditions. Website materials do not provide site-specific design, certification or electrical instructions.
+## Electrical information
 
-## Intellectual property
+Website content describes the services we provide. Electrical installation and testing should be carried out by competent persons with the skills and equipment appropriate to the work.
 
-Radius Technology UK has been identified in relation to website intellectual property. [Confirm its ownership or licensing role, which assets it covers, and permissions for reproducing photographs, schematics and guides.] Third-party materials may be subject to their owners' rights. You may browse the website and keep a copy of information reasonably needed to make an enquiry. Any wider permission depends on the rights that apply to the relevant material.
+## Intellectual property and acceptable use
 
-## Acceptable use
+Website material is owned by or licensed to its respective rights holders. You may browse, print for reference and share links. Any further use is subject to applicable rights and permissions. Use the website lawfully and do not impersonate others, introduce malicious software or interfere with its availability or security.
 
-Use the site lawfully. Do not impersonate another person, submit material you have no right to share, introduce malicious software or interfere with the site's operation. If you follow a link to another website, that site's terms and privacy practices apply.
+## Privacy and governing law
 
-## Privacy and applicable law
-
-Our Privacy and Cookie Policies explain how personal information and website technologies are handled. These terms are governed by the law of England and Wales without limiting mandatory consumer rights or rights to bring proceedings in another competent court.
+Read our [Privacy Policy](privacy-policy.html) and [Cookie Policy](cookie-policy.html) for information on personal data and the website. The law of England and Wales governs these terms, subject to mandatory consumer protections and any right to bring proceedings elsewhere.

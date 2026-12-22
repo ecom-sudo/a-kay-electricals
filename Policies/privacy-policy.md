@@ -1,29 +1,29 @@
 # Privacy Policy
 
-- **Company Name** A-KAY ELECTRICS LTD
-- **Version Number** Version 1.0 (pending confirmation)
-- **Date Published** 26 December 2026 (planned)
+- **Company Name** A-Kay Electrics Ltd (Company No. 13523520)
+- **Version Number** Version 1.0
+- **Date Published** 22 December 2026
 
 ## Who we are
 
-A-KAY ELECTRICS LTD, company number 13523520, is the controller for the personal data covered by this policy. Our postal address is Albany St, Maidstone, ME14 5AJ. Email [contact email pending]. Telephone 07901 868383.
+A-Kay Electrics Ltd (company number 13523520) is the data controller. Contact us on 07901 868383 or write to Albany Street, Maidstone, Kent, ME14 5AJ.
 
-## Information we handle
+## Personal data we handle
 
-Depending on the work, we may handle your name, contact details, billing information, premises address, access instructions and codes, and relevant site photographs or CCTV supplied for the job. Our records may include correspondence, quotations, invoices, installation and maintenance records, Electrical Installation Certificates (EICs), Electrical Installation Condition Reports (EICRs) and information needed for fault finding and emergency call-outs. We may receive these details from you, your representative, a landlord, a facilities manager or during a site visit.
+We use customer and business contact details, billing and site addresses, access instructions, installation photographs, technical records, correspondence, quotations and payment records to arrange, deliver and document electrical work. Information entered into the website enquiry tool stays in the open page until you copy it and choose to share it.
 
-## How we use it
+## Why we use it
 
-We use information to respond to enquiries, issue quotes, arrange access, perform and document electrical work, issue reports and certificates, invoice customers and resolve complaints. For individual customers, we rely on contract and pre-contractual steps where the information is necessary for those purposes. For business contacts and property representatives, we rely on legitimate interests in administering jobs and communicating with the organisations involved. We rely on legal obligation where recordkeeping or disclosure is required by law, and on legitimate interests where necessary to manage disputes and defend legal claims.
+We process information to take steps you request before a contract and to perform a contract with you. Where the contact represents a business customer, we rely on our legitimate interest in administering that relationship. We also rely on legitimate interests to manage maintenance records, respond to enquiries and handle disputes. We comply with legal obligations for applicable tax records, electrical notifications and other required disclosures.
 
 ## Who receives it
 
-We use AWS and Microsoft 365 in connection with our operations. [Confirm the AWS and Microsoft services and entities that handle each category, any payment or subcontractor recipients, and applicable international transfer arrangements.] We may also disclose information where legally required.
+We use AWS for website hosting and Microsoft 365 for business communications. Depending on the work, information may be shared with accounting and banking providers, building control, the relevant distribution network operator, OZEV for eligible grant applications, or suppliers that need a site address for deliveries. Where we use a provider that transfers personal data outside the UK, we use safeguards required by UK data protection law.
 
 ## Retention
 
-Our stated retention period for customer records and electrical certificates is five years. [Confirm the event that starts the period, the handling of access codes and site media, and any longer legal or contractual retention requirements.]
+Unaccepted quote enquiries are kept for up to 12 months. Accepted quotes, invoices and relevant tax records are generally kept for six years. Electrical test certificates and compliance records are generally kept for six years and may be kept for up to ten years for major rewires and commercial fixed-wire work. We retain records longer where required by law or to resolve an active dispute.
 
 ## Your rights
 
-Depending on the circumstances, you can request access, correction, erasure, restriction, portability or object to processing. Where we rely on consent, you can withdraw it at any time. Use the contact details above to make a request. You can also make a complaint to the [Information Commissioner's Office](https://ico.org.uk/make-a-complaint/).
+Depending on the circumstances, you can request access, correction, erasure, restriction or portability, object to processing, and withdraw consent where we rely on it. Call 07901 868383 or write to the address above. You can complain to the [Information Commissioner's Office](https://ico.org.uk/make-a-complaint/).

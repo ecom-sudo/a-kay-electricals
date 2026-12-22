@@ -6,6 +6,10 @@ const draft = document.querySelector('#draft');
 const panel = document.querySelector('#draft-panel');
 const status = document.querySelector('#status');
 const submit = form.querySelector('button[type="submit"]');
+const linkedService = new URLSearchParams(window.location.search).get('service');
+if ([...service.options].some((option) => option.value === linkedService)) {
+  service.value = linkedService;
+}
 mountVerification(document.querySelector('#enquiry-verification'), (message) => {
   status.textContent = message;
 });

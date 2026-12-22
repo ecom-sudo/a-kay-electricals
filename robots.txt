@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://main.dbve1hcxqxuj4.amplifyapp.com/sitemap.xml

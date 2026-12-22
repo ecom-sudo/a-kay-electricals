@@ -1,25 +1,21 @@
-# Modern Slavery Policy
+# Modern Slavery and Human Trafficking Policy
 
-- **Company Name** A-KAY ELECTRICS LTD
-- **Version Number** Version 1.0 (pending confirmation)
-- **Date Published** 26 December 2026 (planned)
+- **Company Name** A-Kay Electrics Ltd (Company No. 13523520)
+- **Version Number** Version 1.0
+- **Date Published** 22 December 2026
 
-## Purpose and scope
+## Our commitment
 
-A-KAY ELECTRICS LTD is committed to preventing forced labour, trafficking, servitude and other forms of modern slavery in its domestic and commercial electrical contracting work. This voluntary policy applies to our work and to the businesses that supply goods or labour for it.
+A-Kay Electrics Ltd opposes forced labour, servitude, human trafficking and all forms of modern slavery. We publish this policy voluntarily. Our annual turnover is below the £36 million threshold in the UK transparency in supply chains rules.
 
 ## Electrical supply chain
 
-We source materials from UK electrical wholesalers. These materials include cabling, switchgear, lighting and other installation and maintenance components. We consider the origin and traceability of goods where supply chains present higher risks.
+We source electrical materials through established UK wholesalers and authorised supply channels. This includes cabling, switchgear, lighting, EV charging products and solar equipment. We ask about origin, traceability and labour arrangements where the risk warrants it.
 
-## Supplier and subcontractor checks
+## Supplier and labour checks
 
-Before appointing a supplier or subcontractor, we will verify its business identity and review whether the arrangement depends on labour providers or further subcontracting. We will ask for proportionate information on sourcing or labour arrangements where the risk warrants it. We will review concerns such as unclear origin, unusually low prices, unexplained labour deductions, worker-paid recruitment fees, withheld identity documents or restrictions on workers' freedom to leave.
+We verify relevant supplier and subcontractor details before engagement and make appropriate identity, right-to-work and qualification checks for the work involved. We require lawful pay and safe working conditions. Where concerns arise, we investigate and may require corrective action, suspend procurement or end the arrangement.
 
-For subcontractors working at customer sites, we will require a named supervisor and clear responsibility for any further subcontracting. If a concern is substantiated, we will ask for corrective action, suspend orders or appointments where appropriate, or end the relationship if the risk cannot be addressed.
+## Reporting
 
-## Reporting and review
-
-Workers, suppliers, subcontractors and customers can report a concern to [reporting contact pending]. We will handle reports sensitively, protect the person reporting from retaliation in line with our responsibilities, and prioritise the safety of anyone affected. If someone is in immediate danger, call 999.
-
-We will review this policy as our supplier arrangements or risks change. [Confirm the internal policy owner and escalation route.]
+Workers, suppliers, clients and members of the public can report concerns to the Director by calling 07901 868383 or writing to Albany Street, Maidstone, Kent, ME14 5AJ. We handle reports sensitively and prioritise the safety of those affected. Call 999 if someone is in immediate danger.
