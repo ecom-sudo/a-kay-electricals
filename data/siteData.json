@@ -1,0 +1,174 @@
+{
+  "company": {
+    "name": "A-Kay Electrics Ltd",
+    "legalName": "A-KAY ELECTRICS LTD",
+    "number": "13523520",
+    "foundingDate": "2021-07-21",
+    "address": {
+      "streetAddress": "Albany Street",
+      "addressLocality": "Maidstone",
+      "addressRegion": "Kent",
+      "postalCode": "ME14 5AJ",
+      "addressCountry": "GB"
+    },
+    "phone": "07901 868383",
+    "telephone": "+447901868383",
+    "hours": "Mon–Fri 09:00–17:00, Sat 09:00–13:00",
+    "origin": "https://main.dbve1hcxqxuj4.amplifyapp.com",
+    "requestedDomain": "https://akayelectrics.co.uk",
+    "areaServed": [
+      "Maidstone",
+      "Medway",
+      "Tonbridge",
+      "Sevenoaks",
+      "Swale"
+    ]
+  },
+  "domestic": [
+    {
+      "label": "Consumer units & SPD",
+      "path": "/services/consumer-units",
+      "legacy": "/services/consumer-unit-upgrades.html"
+    },
+    {
+      "label": "Full & partial house rewires",
+      "path": "/services/house-rewires",
+      "legacy": "/services/house-rewires.html"
+    },
+    {
+      "label": "Landlord & homebuyer EICRs",
+      "path": "/services/landlord-homebuyer-eicr",
+      "legacy": "/services/landlord-homebuyer-eicrs.html"
+    },
+    {
+      "label": "Fault finding & emergency call-outs",
+      "path": "/services/fault-finding-emergency",
+      "legacy": "/services/electrical-fault-finding.html"
+    },
+    {
+      "label": "Home EV charger installations",
+      "path": "/services/ev-charger-installation",
+      "legacy": "/services/ev-charger-installation.html"
+    },
+    {
+      "label": "Indoor & outdoor lighting and SWA power",
+      "path": "/services/indoor-outdoor-lighting-swa",
+      "legacy": "/services/garden-lighting-and-power.html"
+    },
+    {
+      "label": "Sockets, kitchen & bathroom electrics",
+      "path": "/services/sockets-kitchen-bathroom",
+      "legacy": "/services/sockets-kitchen-bathroom-electrics.html"
+    },
+    {
+      "label": "Smart heating & interlinked alarms",
+      "path": "/services/smart-heating-fire-alarms",
+      "legacy": "/services/smart-heating-and-alarms.html"
+    },
+    {
+      "label": "Solar PV & battery storage",
+      "path": "/services/solar-pv-battery-storage",
+      "legacy": "/services/solar-pv-battery-storage.html"
+    }
+  ],
+  "commercial": [
+    {
+      "label": "Commercial EICRs & fixed-wire testing",
+      "path": "/services/commercial-eicr-testing",
+      "legacy": "/services/commercial-eicrs.html"
+    },
+    {
+      "label": "Emergency lighting & logbooks",
+      "path": "/services/emergency-lighting",
+      "legacy": "/services/emergency-lighting.html"
+    },
+    {
+      "label": "Commercial fire alarm systems",
+      "path": "/services/commercial-fire-alarms",
+      "legacy": "/services/commercial-fire-alarms.html"
+    },
+    {
+      "label": "Three-phase & machinery supplies",
+      "path": "/services/three-phase-machinery",
+      "legacy": "/services/three-phase-power.html"
+    },
+    {
+      "label": "LED upgrades & commercial fit-outs",
+      "path": "/services/commercial-led-fitouts",
+      "legacy": "/services/commercial-led-fit-outs.html"
+    },
+    {
+      "label": "Data cabling & industrial containment",
+      "path": "/services/data-cabling-containment",
+      "legacy": "/services/data-cabling-and-containment.html"
+    },
+    {
+      "label": "PAT testing & reactive maintenance",
+      "path": "/services/pat-testing-maintenance",
+      "legacy": "/services/pat-testing-and-maintenance.html"
+    },
+    {
+      "label": "Workplace EV charging",
+      "path": "/services/workplace-ev-charging"
+    }
+  ],
+  "areas": [
+    {
+      "label": "Medway",
+      "path": "/areas/medway",
+      "legacy": "/areas/medway.html"
+    },
+    {
+      "label": "Tonbridge",
+      "path": "/areas/tonbridge",
+      "legacy": "/areas/tonbridge.html"
+    },
+    {
+      "label": "Sevenoaks",
+      "path": "/areas/sevenoaks",
+      "legacy": "/areas/sevenoaks.html"
+    },
+    {
+      "label": "Swale",
+      "path": "/areas/swale",
+      "legacy": "/areas/swale.html"
+    }
+  ],
+  "trust": [
+    {
+      "label": "About & Projects",
+      "path": "/about-projects"
+    },
+    {
+      "label": "Why Us",
+      "path": "/why-us-vs-cowboy-electricians"
+    }
+  ],
+  "legal": [
+    {
+      "label": "Privacy Policy",
+      "path": "/privacy-policy",
+      "legacy": "/Policies/privacy-policy.html"
+    },
+    {
+      "label": "Terms and Conditions",
+      "path": "/terms-and-conditions",
+      "legacy": "/Policies/terms-and-conditions.html"
+    },
+    {
+      "label": "Cookie Policy",
+      "path": "/cookie-policy",
+      "legacy": "/Policies/cookie-policy.html"
+    },
+    {
+      "label": "Modern Slavery Policy",
+      "path": "/modern-slavery-policy",
+      "legacy": "/Policies/modern-slavery-policy.html"
+    },
+    {
+      "label": "Website Terms of Use",
+      "path": "/website-terms-of-use",
+      "legacy": "/Policies/website-terms-of-use.html"
+    }
+  ]
+}

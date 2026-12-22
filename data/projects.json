@@ -1,0 +1,26 @@
+[
+  {
+    "title": "EV charger and consumer unit upgrade",
+    "place": "Maidstone · ME14",
+    "image": "Zappi charge point and consumer unit",
+    "summary": "A tethered myenergi Zappi installation with a metal RCBO consumer unit and Type 2 surge protection."
+  },
+  {
+    "title": "Full three-bedroom house rewire",
+    "place": "Tonbridge · TN9",
+    "image": "First-fix wiring and finished fittings",
+    "summary": "First- and second-fix work, including LED downlights, sockets, smart heating controls and interlinked alarms."
+  },
+  {
+    "title": "Three-phase distribution and warehouse LEDs",
+    "place": "Sittingbourne · ME10",
+    "image": "Three-phase distribution and high-bay LEDs",
+    "summary": "Three-phase distribution, machinery supplies, high-bay lighting and emergency lighting for a warehouse."
+  },
+  {
+    "title": "Landlord EICR and remedial work",
+    "place": "Rochester · ME1",
+    "image": "Electrical inspection and consumer unit",
+    "summary": "Fixed-wire inspection and follow-up work to address earthing and circuit protection findings."
+  }
+]

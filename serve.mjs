@@ -1,44 +1,60 @@
 import { createServer } from 'node:http';
 import { createReadStream } from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import { aliases, root, routes } from './scripts/site-data.mjs';
+import { llms, robots, sitemap } from './scripts/discovery.mjs';
+import { renderRoute } from './scripts/render-site.mjs';
 
-const pages = {
-  '/': ['index.html', 'text/html; charset=utf-8'],
-  '/index.html': ['index.html', 'text/html; charset=utf-8'],
-  '/styles.css': ['styles.css', 'text/css; charset=utf-8'],
-  '/site.js': ['site.js', 'text/javascript; charset=utf-8'],
-  '/booking-spec.json': ['booking-spec.json', 'application/json; charset=utf-8'],
-  '/sitemap.xml': ['sitemap.xml', 'application/xml; charset=utf-8'],
-  '/robots.txt': ['robots.txt', 'text/plain; charset=utf-8'],
-  '/turnstile.js': ['turnstile.js', 'text/javascript; charset=utf-8'],
-  '/turnstile-config.js': ['turnstile-config.js', 'text/javascript; charset=utf-8'],
-  '/assets/ak-zappi-hero.jpg': ['assets/ak-zappi-hero.jpg', 'image/jpeg'],
-  '/assets/service-previews.jpg': ['assets/service-previews.jpg', 'image/jpeg'],
-  '/Policies/privacy-policy.html': ['Policies/privacy-policy.html', 'text/html; charset=utf-8'],
-  '/Policies/terms-and-conditions.html': ['Policies/terms-and-conditions.html', 'text/html; charset=utf-8'],
-  '/Policies/cookie-policy.html': ['Policies/cookie-policy.html', 'text/html; charset=utf-8'],
-  '/Policies/modern-slavery-policy.html': ['Policies/modern-slavery-policy.html', 'text/html; charset=utf-8'],
-  '/Policies/website-terms-of-use.html': ['Policies/website-terms-of-use.html', 'text/html; charset=utf-8'],
-};
+const assets = new Map([
+  ['/styles.css', 'text/css'], ['/site.js', 'text/javascript'], ['/site-nav.js', 'text/javascript'],
+  ['/turnstile.js', 'text/javascript'], ['/turnstile-config.js', 'text/javascript'],
+  ['/booking-spec.json', 'application/json'], ['/assets/ak-zappi-hero.jpg', 'image/jpeg'],
+]);
+const discovery = new Map([
+  ['/sitemap.xml', ['application/xml', sitemap]], ['/robots.txt', ['text/plain', robots]],
+  ['/llms.txt', ['text/plain', llms]],
+]);
 
-createServer((request, response) => {
-  const path = new URL(request.url, 'http://localhost').pathname;
-  const entry = Object.hasOwn(pages, path) ? pages[path]
-    : /^\/(?:services|areas)\/[a-z0-9-]+\.html$/.test(path)
-      ? [path.slice(1), 'text/html; charset=utf-8']
-      : null;
-  if (!entry) {
-    response.writeHead(404).end('Page not found');
-    return;
-  }
-  const [file, type] = entry;
-  const stream = createReadStream(new URL(file, import.meta.url));
+function send(response, status, type, content) {
+  response.writeHead(status, { 'Content-Type': type + '; charset=utf-8' }).end(content);
+}
+
+function serveAsset(response, path) {
+  const stream = createReadStream(new URL(path.slice(1), root));
   stream.once('error', (error) => {
     if (response.headersSent) response.destroy(error);
-    else if (error.code === 'ENOENT') response.writeHead(404).end('Page not found');
-    else response.writeHead(500).end('Resource unavailable');
+    else send(response, error.code === 'ENOENT' ? 404 : 500, 'text/plain', 'Resource unavailable');
   });
   stream.once('open', () => {
-    response.setHeader('Content-Type', type);
+    response.setHeader('Content-Type', assets.get(path));
     stream.pipe(response);
   });
-}).listen(4173, '127.0.0.1', () => console.log('http://127.0.0.1:4173'));
+}
+
+export function createSiteServer() {
+  return createServer((request, response) => {
+    if (request.method !== 'GET' && request.method !== 'HEAD') {
+      response.writeHead(405, { Allow: 'GET, HEAD' }).end();
+      return;
+    }
+    const { pathname, search } = new URL(request.url, 'http://localhost');
+    const normalized = pathname.replace(/\/$/, '') || '/';
+    const htmlPath = pathname.endsWith('.html') ? pathname.slice(0, -5) : '';
+    const moved = aliases.get(pathname) ?? (pathname === '/index.html' ? '/' : null)
+      ?? (routes.has(htmlPath) ? htmlPath : null) ?? (pathname !== normalized && routes.has(normalized) ? normalized : null);
+    if (moved) { response.writeHead(308, { Location: moved + search }).end(); return; }
+    if (assets.has(pathname)) { serveAsset(response, pathname); return; }
+    if (discovery.has(pathname)) {
+      const [type, render] = discovery.get(pathname);
+      send(response, 200, type, render());
+      return;
+    }
+    const html = renderRoute(pathname);
+    if (html) send(response, 200, 'text/html', html);
+    else send(response, 404, 'text/plain', 'Page not found');
+  });
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  createSiteServer().listen(4173, '127.0.0.1', () => console.log('http://127.0.0.1:4173'));
+}

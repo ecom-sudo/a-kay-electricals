@@ -1,0 +1,82 @@
+[
+  {
+    "@type": "Offer",
+    "price": "75",
+    "priceCurrency": "GBP",
+    "description": "Attendance and first hour of diagnostics",
+    "url": "#pricing",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Standard electrical call-out"
+    }
+  },
+  {
+    "@type": "Offer",
+    "price": "150",
+    "priceCurrency": "GBP",
+    "description": "First hour, evenings, weekends and bank holidays; attendance subject to availability",
+    "url": "#pricing",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Emergency out-of-hours call-out"
+    }
+  },
+  {
+    "@type": "Offer",
+    "priceSpecification": {
+      "@type": "PriceSpecification",
+      "minPrice": 150,
+      "priceCurrency": "GBP"
+    },
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Domestic EICR"
+    }
+  },
+  {
+    "@type": "Offer",
+    "priceSpecification": {
+      "@type": "PriceSpecification",
+      "minPrice": 480,
+      "priceCurrency": "GBP"
+    },
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Consumer unit upgrade with RCBOs and SPD"
+    }
+  },
+  {
+    "@type": "Offer",
+    "priceSpecification": {
+      "@type": "PriceSpecification",
+      "minPrice": 850,
+      "priceCurrency": "GBP"
+    },
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Home EV charger installation"
+    }
+  },
+  {
+    "@type": "Offer",
+    "priceSpecification": {
+      "@type": "PriceSpecification",
+      "minPrice": 4200,
+      "priceCurrency": "GBP"
+    },
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Full house rewire, 3–4 bedroom home"
+    }
+  },
+  {
+    "@type": "Offer",
+    "price": 55,
+    "priceCurrency": "GBP",
+    "description": "Per subsequent hour, billed in 30-minute increments",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Additional labour"
+    }
+  }
+]

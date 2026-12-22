@@ -175,6 +175,62 @@ form select { appearance: none; cursor: pointer; }
 .policy-meta dt { font-weight: 500; margin-right: .35em; }
 .policy-footer { padding-top: 0; }
 .policy-footer .footer-base { border-top: 0; }
+.site-header { border-bottom: 1px solid var(--line); }
+.shell-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 72px; }
+.shell-navigation, .menu-links { display: flex; align-items: center; gap: 6px; }
+.shell-navigation ul, .mobile-menu ul, .footer-columns ul { list-style: none; padding: 0; margin: 0; }
+.shell-navigation a, .menu-group summary, .mobile-menu a, .footer-columns a, .footer-legal a {
+  display: flex; align-items: center; min-height: 44px;
+}
+.shell-navigation a, .menu-group summary, .mobile-menu a { padding-inline: 10px; font-size: 15px; font-weight: 700; }
+.menu-group { position: relative; }
+.menu-group summary { cursor: pointer; list-style: none; gap: 7px; }
+.menu-group summary::-webkit-details-marker { display: none; }
+.menu-group summary::after { content: "+"; color: var(--ink); }
+.menu-group[open] summary::after { content: "−"; }
+.shell-navigation .menu-group ul {
+  position: absolute; top: 100%; left: 0; z-index: 3; width: max-content; max-width: 340px;
+  padding: 8px; border: 1px solid var(--secondary); border-radius: 8px; background: var(--paper);
+}
+.shell-navigation a:hover, .mobile-menu a:hover, .menu-group summary:hover { background: var(--secondary); color: var(--ink); }
+.menu-toggle { display: none; background: var(--paper); color: var(--ink); border: 1px solid var(--secondary); border-radius: 7px; width: 44px; height: 44px; flex: 0 0 44px; }
+.menu-toggle span { display: block; width: 18px; height: 2px; margin: auto; background: currentColor; box-shadow: 0 -6px currentColor, 0 6px currentColor; }
+.mobile-menu {
+  inset: 0 0 0 auto; margin: 0; padding: 18px; border: 0; width: min(100%, 360px);
+  max-width: none; max-height: none; height: 100dvh; overflow-y: auto; background: var(--paper); color: var(--ink);
+}
+.mobile-menu[open] { animation: drawer-enter .2s ease-out; }
+.mobile-menu::backdrop { background: color-mix(in srgb, var(--ink) 55%, transparent); }
+.mobile-menu .menu-links { display: block; }
+.mobile-menu .menu-group { border-bottom: 1px solid var(--line); }
+.mobile-menu .menu-group ul { padding-left: 10px; }
+.drawer-heading { display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px; }
+.drawer-heading form { margin: 0; padding: 0; border: 0; }
+.drawer-close { min-width: 44px; min-height: 44px; padding-inline: 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--secondary); border-radius: 7px; }
+@keyframes drawer-enter { from { translate: 100% 0; } }
+.footer-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; padding-bottom: 32px; }
+.footer-columns h2 { font: 700 15px/1.6 var(--body); letter-spacing: normal; margin-bottom: 8px; }
+.footer-legal { border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; font-weight: 500; }
+.footer-legal .footer-policies { justify-content: flex-start; margin-top: 8px; }
+.footer-legal .footer-policies a { display: flex; min-height: 44px; }
+.footer-legal [aria-current="page"] { text-decoration: underline; }
+@media (max-width: 1120px) {
+  .site-header { position: sticky; top: 0; z-index: 8; }
+  .shell-bar { flex-wrap: wrap; }
+  .shell-navigation { order: 1; flex-wrap: wrap; }
+  .navigation-ready .shell-bar { flex-wrap: nowrap; width: min(100% - 24px, 1240px); gap: 8px; }
+  .navigation-ready .shell-navigation { display: none; }
+  .navigation-ready .menu-toggle { display: block; }
+  .shell-call { margin-left: auto; padding-inline: 8px; white-space: nowrap; }
+  main [id] { scroll-margin-top: 84px; }
+}
+@media (max-width: 780px) {
+  .footer-columns { grid-template-columns: 1fr; }
+  .footer-legal { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mobile-menu[open] { animation: none; }
+}
 .service-list dt a { text-decoration: underline; text-decoration-color: var(--secondary); text-underline-offset: .18em; }
 .area-links { display: flex; flex-wrap: wrap; gap: 12px; }
 .page-breadcrumb { margin-bottom: 20px; font-size: 15px; font-weight: 700; }
@@ -183,6 +239,32 @@ form select { appearance: none; cursor: pointer; }
 .detail-page details summary { cursor: pointer; font-weight: 700; }
 .detail-page details p { margin-top: 9px; }
 .detail-page ul li + li { margin-top: 8px; }
+.sector-grid, .project-grid { display: grid; gap: 18px; margin-top: 26px; }
+.sector-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sector-card, .project-card { border: 1px solid var(--secondary); border-radius: 12px; padding: 22px; }
+.sector-card { display: flex; flex-direction: column; border-top: 4px solid var(--primary); }
+.sector-card + .sector-card { border-top-color: var(--secondary); }
+.sector-card p { margin-top: 10px; }
+.sector-card ul { margin-bottom: 18px; }
+.sector-card .actions { margin-top: auto; }
+.project-card { overflow: hidden; padding: 0; scroll-margin-top: 84px; }
+.project-card p + h3 { margin-top: 0; }
+.project-card h3 a { text-decoration: underline; text-decoration-color: var(--secondary); text-underline-offset: .18em; }
+.project-card h3 + p { margin-top: 8px; }
+.project-frame { display: grid; place-items: center; min-height: 120px; aspect-ratio: 16 / 9; padding: 16px; text-align: center; background: var(--paper); border-bottom: 1px solid var(--secondary); }
+.project-frame span { display: block; border: 1px solid var(--secondary); border-radius: 6px; padding: 10px; font-size: 14px; font-weight: 500; }
+.detail-page .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.trust-banner { border-block: 1px solid var(--tertiary); }
+.trust-banner p { margin-top: 12px; }
+.trust-banner .section { padding-block: 44px; }
+.table-scroll { overflow-x: auto; }
+.table-scroll table { width: 100%; border-collapse: collapse; text-align: left; }
+.table-scroll th, .table-scroll td { border: 1px solid var(--secondary); padding: 10px; vertical-align: top; }
+@media (max-width: 780px) {
+  .sector-grid, .project-grid, .detail-page .project-grid { grid-template-columns: 1fr; }
+  .project-frame span { font-size: 13px; }
+}
 @media (max-width: 780px) {
   :root { font-size: 16px; }
   h1 { font-size: clamp(34px, 6vw, 38px); }

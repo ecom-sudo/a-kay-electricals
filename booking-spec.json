@@ -92,86 +92,90 @@
   },
   "service_pages": [
     {
-      "name": "Consumer Unit (Fuse Board) Upgrades & Surge Protection (SPD) in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/consumer-unit-upgrades.html"
+      "name": "Consumer units & SPD",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/consumer-units"
     },
     {
-      "name": "Full & Partial House Rewires in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/house-rewires.html"
+      "name": "Full & partial house rewires",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/house-rewires"
     },
     {
-      "name": "Landlord & Homebuyer EICRs (Electrical Safety Certificates) in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/landlord-homebuyer-eicrs.html"
+      "name": "Landlord & homebuyer EICRs",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/landlord-homebuyer-eicr"
     },
     {
-      "name": "Electrical Fault Finding & Emergency Call-Outs in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/electrical-fault-finding.html"
+      "name": "Fault finding & emergency call-outs",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/fault-finding-emergency"
     },
     {
-      "name": "OZEV-Approved EV Charger Installations in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/ev-charger-installation.html"
+      "name": "Home EV charger installations",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/ev-charger-installation"
     },
     {
-      "name": "Indoor, Outdoor & Garden Lighting & SWA Power in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/garden-lighting-and-power.html"
+      "name": "Indoor & outdoor lighting and SWA power",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/indoor-outdoor-lighting-swa"
     },
     {
-      "name": "Extra Sockets, Kitchen & Bathroom Electrics in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/sockets-kitchen-bathroom-electrics.html"
+      "name": "Sockets, kitchen & bathroom electrics",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/sockets-kitchen-bathroom"
     },
     {
-      "name": "Smart Heating Controls & Interlinked Smoke/Heat/CO Alarms in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/smart-heating-and-alarms.html"
+      "name": "Smart heating & interlinked alarms",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/smart-heating-fire-alarms"
     },
     {
-      "name": "Domestic Solar PV & Battery Storage in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/solar-pv-battery-storage.html"
+      "name": "Solar PV & battery storage",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/solar-pv-battery-storage"
     },
     {
-      "name": "Commercial EICRs & Fixed Wire Testing in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/commercial-eicrs.html"
+      "name": "Commercial EICRs & fixed-wire testing",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/commercial-eicr-testing"
     },
     {
-      "name": "Emergency Lighting Installation, Testing & Logbooks in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/emergency-lighting.html"
+      "name": "Emergency lighting & logbooks",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/emergency-lighting"
     },
     {
-      "name": "Commercial Fire Alarm Systems in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/commercial-fire-alarms.html"
+      "name": "Commercial fire alarm systems",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/commercial-fire-alarms"
     },
     {
-      "name": "Three-Phase Power Distribution & Machinery Supplies in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/three-phase-power.html"
+      "name": "Three-phase & machinery supplies",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/three-phase-machinery"
     },
     {
-      "name": "Commercial LED Upgrades & Office/Retail Fit-Outs in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/commercial-led-fit-outs.html"
+      "name": "LED upgrades & commercial fit-outs",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/commercial-led-fitouts"
     },
     {
-      "name": "Data Cabling & Industrial Containment in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/data-cabling-and-containment.html"
+      "name": "Data cabling & industrial containment",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/data-cabling-containment"
     },
     {
-      "name": "PAT Testing & Reactive Electrical Maintenance in Maidstone & Kent",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/pat-testing-and-maintenance.html"
+      "name": "PAT testing & reactive maintenance",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/pat-testing-maintenance"
+    },
+    {
+      "name": "Workplace EV charging",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/services/workplace-ev-charging"
     }
   ],
   "location_pages": [
     {
-      "name": "Domestic & Commercial Electricians in Medway (Rochester, Chatham, Gillingham & Rainham)",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/areas/medway.html"
+      "name": "Medway",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/areas/medway"
     },
     {
-      "name": "Domestic & Commercial Electricians in Tonbridge",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/areas/tonbridge.html"
+      "name": "Tonbridge",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/areas/tonbridge"
     },
     {
-      "name": "Domestic & Commercial Electricians in Sevenoaks",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/areas/sevenoaks.html"
+      "name": "Sevenoaks",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/areas/sevenoaks"
     },
     {
-      "name": "Domestic, Commercial & Industrial Electricians in Swale (Sittingbourne, Faversham & Isle of Sheppey)",
-      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/areas/swale.html"
+      "name": "Swale",
+      "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/areas/swale"
     }
   ]
 }

@@ -15,7 +15,9 @@ A-Kay Electricals Ltd needs a residential services website. Confirm business con
 
 ## Website content and design
 
-- The December catalogue adds 16 dedicated service pages and four area guides for Medway, Tonbridge, Sevenoaks and Swale. Link them from the homepage and include them in the sitemap. Keep the verified Amplify hostname canonical while the supplied domain remains unresolved. The published policies use Version 1.0 and 22 December 2026.
+- Refactor Steps 1–3 use the shared Node renderer and `data/siteData.json`. Keep the existing Zappi hero and local enquiry tool. All 28 subpages use clean routes. The Node server renders them on request, and Amplify publishes the same templates as static output from `npm run build`.
+
+- The December catalogue adds 17 dedicated service pages and four area guides for Medway, Tonbridge, Sevenoaks and Swale. Link them from the homepage and include them in the sitemap. Keep the verified Amplify hostname canonical while the supplied domain remains unresolved. The published policies use Version 1.0 and 22 December 2026.
 
 - Use a hazy white, approved pink and approved blue background for How it works, with solid pink step badges and white cards.
 
