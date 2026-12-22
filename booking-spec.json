@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "legal_name": "A-KAY ELECTRICS LTD",
+    "company_number": "13523520",
+    "address": "Albany Street, Maidstone, Kent, ME14 5AJ, United Kingdom",
+    "telephone": "+447901868383",
+    "website": "https://main.dbve1hcxqxuj4.amplifyapp.com/"
+  },
+  "service_area": [
+    "Maidstone (ME14, ME15, ME16, ME17)",
+    "Medway (Rochester, Chatham, Gillingham, Rainham)",
+    "Tonbridge",
+    "Sevenoaks",
+    "Swale"
+  ],
+  "hours": {
+    "standard": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      {
+        "days": [
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ],
+    "time_zone": "Europe/London",
+    "emergency_callout": "Out-of-hours by phone, subject to availability"
+  },
+  "booking_behaviour": {
+    "live_calendar_booking": false,
+    "website_enquiry_form": "https://main.dbve1hcxqxuj4.amplifyapp.com/#contact",
+    "enquiry_form_submits": false,
+    "direct_action": {
+      "type": "telephone",
+      "url": "tel:+447901868383",
+      "purpose": "Confirm appointment availability or request a written email quote"
+    }
+  },
+  "commercial_terms": {
+    "quote_fee": 0,
+    "quote_currency": "GBP",
+    "quote_delivery": "email",
+    "quote_validity_days": 14,
+    "deposit_required_for_items_over_gbp": 250,
+    "payment_due": "On completion for domestic and commercial work",
+    "guide_rates": {
+      "currency": "GBP",
+      "standard_first_hour": 75,
+      "subsequent_hourly": 55,
+      "subsequent_billing_increment_minutes": 30,
+      "emergency_first_hour": 150,
+      "eicr_1_2_bed_from": 150,
+      "eicr_3_4_bed_from": 180,
+      "consumer_unit_upgrade_from": 480,
+      "home_ev_charger_install_from": 850,
+      "full_3_4_bedroom_rewire_from": 4200
+    }
+  },
+  "services": {
+    "domestic": [
+      "Consumer units and surge protection",
+      "Full and partial house rewires",
+      "Landlord and homebuyer EICRs",
+      "Electrical fault finding and emergency call-outs",
+      "OZEV-authorised EV charger installation",
+      "Indoor and outdoor lighting and garden power",
+      "Extra sockets, kitchen and bathroom electrics",
+      "Smart heating controls, smoke, heat and CO alarms",
+      "Domestic solar PV and battery storage"
+    ],
+    "commercial": [
+      "Commercial EICRs and fixed-wire testing",
+      "Emergency lighting installation, testing and logbooks",
+      "Commercial fire alarm systems",
+      "Three-phase distribution and machinery supplies",
+      "LED upgrades and commercial fit-outs",
+      "Data cabling and industrial containment",
+      "PAT testing and reactive maintenance",
+      "Workplace EV charging"
+    ]
+  }
+}

@@ -6,6 +6,16 @@ import worker from './turnstile-worker.mjs';
 const html = await readFile(new URL('index.html', import.meta.url), 'utf8');
 const css = await readFile(new URL('styles.css', import.meta.url), 'utf8');
 
+test('the booking specification matches the public phone number and enquiry behaviour', async () => {
+  const data = JSON.parse(await readFile(new URL('booking-spec.json', import.meta.url), 'utf8'));
+  const [, schema] = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  assert.equal(data.entity.telephone, JSON.parse(schema).telephone);
+  assert.ok(html.includes(`href="tel:${data.entity.telephone}"`));
+  assert.ok(html.includes('href="booking-spec.json"'));
+  assert.equal(data.booking_behaviour.live_calendar_booking, false);
+  assert.equal(data.booking_behaviour.enquiry_form_submits, false);
+});
+
 test('the homepage and policy pages load the approved web fonts', async () => {
   const links = [...html.matchAll(/href="(Policies\/[\w-]+\.html)"/g)];
   const pages = await Promise.all(links.map(([, path]) => readFile(new URL(path, import.meta.url), 'utf8')));

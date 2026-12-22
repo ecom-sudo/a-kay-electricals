@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Domestic and commercial electricians in Maidstone and Kent. Written quotes for rewires, EICRs, EV chargers, electrical repairs and commercial installations.">
-  <title>Domestic &amp; Commercial Electrician in Maidstone | A-Kay Electrics</title>
+  <meta name="description" content="A-Kay Electrics provides domestic, commercial and industrial installations, EICRs, EV charging, solar PV and emergency fault finding in Maidstone and Kent.">
+  <title>Domestic, Commercial &amp; Industrial Electrician in Maidstone | A-Kay Electrics</title>
+  <link rel="alternate" type="application/json" href="booking-spec.json" title="A-Kay Electrics service and booking data">
   <link rel="canonical" href="https://main.dbve1hcxqxuj4.amplifyapp.com/">
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=general-sans%40600%2C700&amp;display=swap">
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=satoshi%40400%2C500%2C700&amp;display=swap">
@@ -16,7 +17,7 @@
     "@context": "https://schema.org",
     "@type": "Electrician",
     "@id": "https://main.dbve1hcxqxuj4.amplifyapp.com/#business",
-    "name": "A-Kay Electrics",
+    "name": "A-Kay Electrics Ltd",
     "legalName": "A-KAY ELECTRICS LTD",
     "identifier": "13523520",
     "foundingDate": "2021-07-21",
@@ -24,27 +25,279 @@
     "sameAs": "https://find-and-update.company-information.service.gov.uk/company/13523520",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Albany St",
+      "streetAddress": "Albany Street",
       "addressLocality": "Maidstone",
       "addressRegion": "Kent",
       "postalCode": "ME14 5AJ",
       "addressCountry": "GB"
     },
-    "areaServed": ["Maidstone ME14–ME17", "Rochester", "Chatham", "Gillingham", "Rainham, Kent", "Tonbridge", "Sevenoaks", "Swale"],
+    "areaServed": [
+      "Maidstone (ME14, ME15, ME16, ME17)",
+      "Medway (Rochester, Chatham, Gillingham, Rainham)",
+      "Tonbridge",
+      "Sevenoaks",
+      "Swale"
+    ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Domestic and commercial electrical services",
       "itemListElement": [
-        {"@type":"Offer","price":"75","priceCurrency":"GBP","description":"Attendance and first hour of diagnostics","url":"https://main.dbve1hcxqxuj4.amplifyapp.com/#pricing","itemOffered":{"@type":"Service","name":"Standard electrical call-out"}},
-        {"@type":"Offer","price":"150","priceCurrency":"GBP","description":"First hour, evenings, weekends and bank holidays; attendance subject to availability","url":"https://main.dbve1hcxqxuj4.amplifyapp.com/#pricing","itemOffered":{"@type":"Service","name":"Emergency out-of-hours call-out"}},
-        {"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":150,"priceCurrency":"GBP"},"itemOffered":{"@type":"Service","name":"Domestic EICR"}},
-        {"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":480,"priceCurrency":"GBP"},"itemOffered":{"@type":"Service","name":"Consumer unit upgrade with RCBOs and SPD"}},
-        {"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":850,"priceCurrency":"GBP"},"itemOffered":{"@type":"Service","name":"Home EV charger installation"}},
-        {"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":4200,"priceCurrency":"GBP"},"itemOffered":{"@type":"Service","name":"Full house rewire, 3–4 bedroom home"}},
-        {"@type":"Service","name":"Domestic electrical installations and repairs","url":"https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"},
-        {"@type":"Service","name":"Commercial and industrial electrical work","url":"https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"}
+        {
+          "@type": "Offer",
+          "price": "75",
+          "priceCurrency": "GBP",
+          "description": "Attendance and first hour of diagnostics",
+          "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#pricing",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Standard electrical call-out"
+          }
+        },
+        {
+          "@type": "Offer",
+          "price": "150",
+          "priceCurrency": "GBP",
+          "description": "First hour, evenings, weekends and bank holidays; attendance subject to availability",
+          "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#pricing",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Emergency out-of-hours call-out"
+          }
+        },
+        {
+          "@type": "Offer",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 150,
+            "priceCurrency": "GBP"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Domestic EICR"
+          }
+        },
+        {
+          "@type": "Offer",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 480,
+            "priceCurrency": "GBP"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Consumer unit upgrade with RCBOs and SPD"
+          }
+        },
+        {
+          "@type": "Offer",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 850,
+            "priceCurrency": "GBP"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Home EV charger installation"
+          }
+        },
+        {
+          "@type": "Offer",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 4200,
+            "priceCurrency": "GBP"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Full house rewire, 3–4 bedroom home"
+          }
+        },
+        {
+          "@type": "Offer",
+          "price": 55,
+          "priceCurrency": "GBP",
+          "description": "Per subsequent hour, billed in 30-minute increments",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Additional labour"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Consumer units and surge protection",
+            "description": "Replace outdated fuse boards with a metal consumer unit, individual RCBO protection and Type 2 surge protection where specified. We test the circuits, issue the relevant certification and arrange Part P notification for notifiable work in England. Guide price from £480.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Full and partial house rewires",
+            "description": "First- and second-fix wiring for older homes, renovations, loft conversions and extensions. Quotes can cover new cable runs, back boxes, earthing and bonding, a consumer unit, sockets, switches and lighting. A full rewire for a 3–4 bedroom home starts at £4,200 after a site survey.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Landlord and homebuyer EICRs",
+            "description": "We inspect and test fixed wiring, consumer units and accessories. The Electrical Installation Condition Report records any C1 (danger present), C2 (potentially dangerous), FI (further investigation required) or C3 (improvement recommended) observations. We issue the report digitally and quote separately for remedial work. From £150 for 1–2 bedrooms or £180 for 3–4 bedrooms.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Electrical fault finding and emergency call-outs",
+            "description": "Diagnostics for repeated trips, dead sockets, flickering lights, loss of power, suspected overheating and water damage. Standard attendance and first-hour fault finding from £75, then £55 per hour. Out-of-hours emergency attendance starts at £150 for the first hour, subject to availability.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "OZEV-authorised EV charger installation",
+            "description": "Tethered and untethered chargers from myenergi Zappi, Ohme, Wallbox and Pod Point. Options include 7 kW single-phase and 22 kW three-phase, subject to supply and vehicle compatibility. The quote covers the dedicated supply and any applicable load balancing, protection and distribution network operator notification. From £850.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Indoor and outdoor lighting and garden power",
+            "description": "LED downlights, pendant fittings, security floodlights with PIR sensors, soffit lighting and weatherproof garden lighting. We also install steel wire armoured power supplies for sheds, garages, workshops, summerhouses, hot tubs and outdoor sockets.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Extra sockets, kitchen and bathroom electrics",
+            "description": "Additional sockets and USB-C outlets, fused spurs, cooker and induction hob circuits, extractor fans, electric showers, heated towel rails and lighting suited to the bathroom zone.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Smart heating controls, smoke, heat and CO alarms",
+            "description": "Set up Hive, Nest, Tado and Honeywell thermostats and multi-zone heating controls. We install interlinked mains-powered smoke and heat alarms, and carbon monoxide detectors specified for the property and applicable standards.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Domestic solar PV and battery storage",
+            "description": "Install and integrate domestic solar PV arrays, hybrid inverters, AC and DC isolation, generation meters and home battery storage. We agree the scope and whether backup power is included.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#domestic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Commercial EICRs and fixed-wire testing",
+            "description": "Periodic inspection of commercial and industrial distribution boards and circuits. We agree access, isolation and testing windows in advance. Out-of-hours testing is available to reduce disruption. Reports support your electrical safety and maintenance records.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Emergency lighting installation, testing and logbooks",
+            "description": "Design and installation of maintained and non-maintained LED emergency fittings, exit signs and twin-spot lights. We carry out three-hour duration tests where applicable, rectify faults and update site logbooks in line with the applicable BS 5266 guidance.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Commercial fire alarm systems",
+            "description": "Installation, alterations and scheduled servicing of conventional and addressable fire detection and alarm systems, including call points, sounders, strobes and detectors. We agree the system scope in line with the applicable BS 5839-1 guidance.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Three-phase distribution and machinery supplies",
+            "description": "400 V three-phase distribution boards, armoured submains, rotary isolators, industrial sockets and dedicated supplies for machinery, compressors, HVAC and commercial kitchens.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "LED upgrades and commercial fit-outs",
+            "description": "High-bay warehouse LEDs, office ceiling panels, retail display lighting and occupancy sensors. We also undertake first- and second-fix electrical fit-outs for commercial premises.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Data cabling and industrial containment",
+            "description": "Cat6 and Cat6a structured cabling, patch panels, galvanised steel trunking, cable trays, basket trays and metal conduit.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "PAT testing and reactive maintenance",
+            "description": "Portable appliance testing with barcoded asset labels and digital results registers. Priority reactive maintenance contracts are available for managed commercial properties.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Workplace EV charging",
+            "description": "Tethered and untethered workplace charge points. We assess supply capacity, charger locations and load management before agreeing the installation scope.",
+            "url": "https://main.dbve1hcxqxuj4.amplifyapp.com/#commercial"
+          }
+        }
       ]
-    }
+    },
+    "telephone": "+447901868383",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ]
   }
   </script>
 </head>
@@ -62,12 +315,20 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <p class="eyebrow"><span></span> DOMESTIC &amp; COMMERCIAL</p>
-          <h1>Electricians in <em>Maidstone &amp; Kent.</em></h1>
-          <p class="lede">A-Kay Electrics handles everything from a tripping circuit or landlord EICR to a home EV charger, full rewire or three-phase fit-out. Over 10 years of hands-on electrical experience.</p>
-          <div class="actions"><a class="button mint" href="#contact">Plan an electrical job</a><a class="button ghost" href="#services">Explore services</a></div>
+          <h1>Domestic, Commercial &amp; Industrial Electricians in <em>Maidstone &amp; Kent</em></h1>
+          <p class="lede">A-Kay Electrics Ltd delivers BS 7671 18th Edition electrical installations, testing, EV charging, solar PV and reactive fault finding across Maidstone (ME14–ME17), Medway, Tonbridge, Sevenoaks and Swale. Over 10 years of hands-on electrical expertise with clear, upfront quotes.</p>
+          <div class="actions"><a class="button mint" href="tel:+447901868383">Call <span class="phone-number">07901 868383</span></a><a class="button ghost" href="#contact">Prepare a quote enquiry</a></div>
         </div>
       </div>
       <div class="hero-visual"><img src="assets/ak-zappi-hero.jpg" width="1254" height="1254" alt="A-K beside a wall-mounted myenergi Zappi EV charger" fetchpriority="high"></div>
+    </section>
+    <section class="trust-strip" aria-label="Business and compliance information">
+      <ul class="wrap">
+        <li><strong>Registered UK company</strong><span>A-Kay Electrics Ltd · 13523520</span></li>
+        <li><strong>Based in Maidstone</strong><span>Albany Street, Maidstone, Kent, ME14 5AJ</span></li>
+        <li><strong>Installation standards</strong><span>BS 7671 18th Edition · Part P where applicable · OZEV-authorised installer</span></li>
+        <li><strong>Clear pricing</strong><span>Free written email quotes valid for 14 days. Payment on completion, with a deposit for items over £250.</span></li>
+      </ul>
     </section>
     <section class="section wrap" id="services">
       <div class="heading"><div><p class="eyebrow green"><span></span> OUR SERVICES</p><h2>What can we help with?</h2></div><p>Repairs, installations and testing for homes and businesses.</p></div>
@@ -82,32 +343,34 @@
     </section>
     <section class="section wrap service-details" id="domestic">
       <p class="eyebrow green"><span></span> HOMES &amp; RENTAL PROPERTIES</p>
-      <h2>Domestic electrical services</h2>
+      <h2>Domestic &amp; residential electrical services in Maidstone</h2>
       <p>Electrical installations, maintenance and fault finding for homeowners, landlords, letting agents and homebuyers.</p>
-      <dl class="service-list">
-        <div><dt>Consumer units and surge protection</dt><dd>Replace an old fuse board with an 18th Edition consumer unit, with individual RCBO protection and a Type 2 surge protection device where specified. We test the installation and provide the relevant paperwork, including Part P notification for notifiable work in England.</dd></div>
-        <div><dt>Full and partial house rewires</dt><dd>First- and second-fix wiring for renovations, extensions and older properties. We agree the room-by-room scope, access and likely disruption before starting.</dd></div>
-        <div><dt>Landlord and homebuyer EICRs</dt><dd>Inspection and testing of fixed wiring, with a digital Electrical Installation Condition Report within 24 hours of inspection. The report records any observations and identifies remedial work or further investigation where required.</dd></div>
-        <div><dt>Fault finding and 24/7 emergency call-outs</dt><dd>Diagnostics for repeated tripping, loss of power, damaged wiring and suspected overheating. Emergency attendance is subject to availability.</dd></div>
-        <div><dt>Home EV charge points</dt><dd>OZEV-authorised installation of tethered and untethered chargers, including Zappi, Ohme, Wallbox and Pod Point. We assess supply capacity, cable routes and load balancing before quoting.</dd></div>
-        <div><dt>Lighting, sockets and outdoor power</dt><dd>Indoor LED lighting, outdoor and security lighting, garden power, extra sockets, cooker circuits, and kitchen and bathroom electrics. We select equipment for the conditions and bathroom zones where it will be installed.</dd></div>
-        <div><dt>Smart heating and alarms</dt><dd>Nest, Hive and Tado heating controls, plus mains-powered interlinked smoke and heat alarms and carbon monoxide alarms specified for the property.</dd></div>
-        <div><dt>Solar PV and battery storage</dt><dd>Electrical integration for domestic solar PV, inverter commissioning and home battery storage, including backup capability where specified.</dd></div>
-      </dl>
+        <dl class="service-list">
+          <div><dt>Consumer units and surge protection</dt><dd>Replace outdated fuse boards with a metal consumer unit, individual RCBO protection and Type 2 surge protection where specified. We test the circuits, issue the relevant certification and arrange Part P notification for notifiable work in England. Guide price from £480.</dd></div>
+          <div><dt>Full and partial house rewires</dt><dd>First- and second-fix wiring for older homes, renovations, loft conversions and extensions. Quotes can cover new cable runs, back boxes, earthing and bonding, a consumer unit, sockets, switches and lighting. A full rewire for a 3–4 bedroom home starts at £4,200 after a site survey.</dd></div>
+          <div><dt>Landlord and homebuyer EICRs</dt><dd>We inspect and test fixed wiring, consumer units and accessories. The Electrical Installation Condition Report records any C1 (danger present), C2 (potentially dangerous), FI (further investigation required) or C3 (improvement recommended) observations. We issue the report digitally and quote separately for remedial work. From £150 for 1–2 bedrooms or £180 for 3–4 bedrooms.</dd></div>
+          <div><dt>Electrical fault finding and emergency call-outs</dt><dd>Diagnostics for repeated trips, dead sockets, flickering lights, loss of power, suspected overheating and water damage. Standard attendance and first-hour fault finding from £75, then £55 per hour. Out-of-hours emergency attendance starts at £150 for the first hour, subject to availability.</dd></div>
+          <div><dt>OZEV-authorised EV charger installation</dt><dd>Tethered and untethered chargers from myenergi Zappi, Ohme, Wallbox and Pod Point. Options include 7 kW single-phase and 22 kW three-phase, subject to supply and vehicle compatibility. The quote covers the dedicated supply and any applicable load balancing, protection and distribution network operator notification. From £850.</dd></div>
+          <div><dt>Indoor and outdoor lighting and garden power</dt><dd>LED downlights, pendant fittings, security floodlights with PIR sensors, soffit lighting and weatherproof garden lighting. We also install steel wire armoured power supplies for sheds, garages, workshops, summerhouses, hot tubs and outdoor sockets.</dd></div>
+          <div><dt>Extra sockets, kitchen and bathroom electrics</dt><dd>Additional sockets and USB-C outlets, fused spurs, cooker and induction hob circuits, extractor fans, electric showers, heated towel rails and lighting suited to the bathroom zone.</dd></div>
+          <div><dt>Smart heating controls, smoke, heat and CO alarms</dt><dd>Set up Hive, Nest, Tado and Honeywell thermostats and multi-zone heating controls. We install interlinked mains-powered smoke and heat alarms, and carbon monoxide detectors specified for the property and applicable standards.</dd></div>
+          <div><dt>Domestic solar PV and battery storage</dt><dd>Install and integrate domestic solar PV arrays, hybrid inverters, AC and DC isolation, generation meters and home battery storage. We agree the scope and whether backup power is included.</dd></div>
+        </dl>
     </section>
     <section class="service-band" id="commercial">
       <div class="section wrap service-details">
         <p class="eyebrow green"><span></span> BUSINESSES &amp; MANAGED SITES</p>
-        <h2>Commercial and industrial electricians</h2>
+        <h2>Commercial &amp; industrial electrical contractors in Kent</h2>
         <p>Electrical works for offices, shops, warehouses, workshops, hospitality venues, schools and managed properties across Kent.</p>
         <dl class="service-list">
-          <div><dt>Commercial EICRs and fixed-wire testing</dt><dd>Periodic inspection and testing of distribution boards, circuits and fixed wiring. We agree the scope, access and shutdown windows in advance. The inspection interval depends on the installation, how the premises are used and the previous report.</dd></div>
-          <div><dt>Emergency lighting and fire alarms</dt><dd>Emergency lighting design, installation and testing, including three-hour duration tests where applicable and monthly or annual logbook support. We also install and maintain commercial fire detection and alarm systems.</dd></div>
-          <div><dt>Three-phase power and machinery supplies</dt><dd>Three-phase distribution boards, submains, local isolators and dedicated power supplies for machinery, workshops and commercial kitchens.</dd></div>
-          <div><dt>LED lighting upgrades and fit-outs</dt><dd>Warehouse high-bay lighting, office LED panels and electrical fit-outs for shops and workspaces. We coordinate circuits, lighting and access around the site programme.</dd></div>
-          <div><dt>Data cabling and containment</dt><dd>Structured Cat6 network cabling and galvanised steel conduit, trunking and cable tray for power and data routes.</dd></div>
-          <div><dt>PAT testing and reactive maintenance</dt><dd>Portable appliance testing with asset registers, plus priority reactive maintenance contracts for premises that need ongoing electrical support.</dd></div>
-          <div><dt>Workplace EV charging</dt><dd>Tethered and untethered charge points for workplace parking. We assess the existing supply, charger locations and load management as part of the installation scope.</dd></div>
+          <div><dt>Commercial EICRs and fixed-wire testing</dt><dd>Periodic inspection of commercial and industrial distribution boards and circuits. We agree access, isolation and testing windows in advance. Out-of-hours testing is available to reduce disruption. Reports support your electrical safety and maintenance records.</dd></div>
+          <div><dt>Emergency lighting installation, testing and logbooks</dt><dd>Design and installation of maintained and non-maintained LED emergency fittings, exit signs and twin-spot lights. We carry out three-hour duration tests where applicable, rectify faults and update site logbooks in line with the applicable BS 5266 guidance.</dd></div>
+          <div><dt>Commercial fire alarm systems</dt><dd>Installation, alterations and scheduled servicing of conventional and addressable fire detection and alarm systems, including call points, sounders, strobes and detectors. We agree the system scope in line with the applicable BS 5839-1 guidance.</dd></div>
+          <div><dt>Three-phase distribution and machinery supplies</dt><dd>400 V three-phase distribution boards, armoured submains, rotary isolators, industrial sockets and dedicated supplies for machinery, compressors, HVAC and commercial kitchens.</dd></div>
+          <div><dt>LED upgrades and commercial fit-outs</dt><dd>High-bay warehouse LEDs, office ceiling panels, retail display lighting and occupancy sensors. We also undertake first- and second-fix electrical fit-outs for commercial premises.</dd></div>
+          <div><dt>Data cabling and industrial containment</dt><dd>Cat6 and Cat6a structured cabling, patch panels, galvanised steel trunking, cable trays, basket trays and metal conduit.</dd></div>
+          <div><dt>PAT testing and reactive maintenance</dt><dd>Portable appliance testing with barcoded asset labels and digital results registers. Priority reactive maintenance contracts are available for managed commercial properties.</dd></div>
+          <div><dt>Workplace EV charging</dt><dd>Tethered and untethered workplace charge points. We assess supply capacity, charger locations and load management before agreeing the installation scope.</dd></div>
         </dl>
       </div>
     </section>
@@ -136,25 +399,27 @@
     </section>
     <section class="section wrap service-details" id="areas">
       <p class="eyebrow green"><span></span> COVERAGE</p>
-      <h2>Maidstone and surrounding Kent</h2>
+      <h2>Local Maidstone electricians for homes and businesses</h2>
       <p>We’re based in Maidstone and cover ME14, ME15, ME16 and ME17. We also work across Medway, including Rochester, Chatham, Gillingham and Rainham, as well as Tonbridge, Sevenoaks and Swale. Include your postcode so we can confirm availability for your address.</p>
-      <p>A-Kay Electrics Ltd was <a href="https://find-and-update.company-information.service.gov.uk/company/13523520">incorporated on 21 July 2021</a>. We bring over 10 years of industry experience to installations, maintenance and testing.</p>
+      <p>A-Kay Electrics Ltd was <a href="https://find-and-update.company-information.service.gov.uk/company/13523520">incorporated on 21 July 2021</a>. We bring over 10 years of industry experience to work for homeowners, landlords, letting agents, facilities managers, retailers and industrial sites. We test installations, provide appropriate certification and agree the scope before work begins.</p>
     </section>
     <section class="section wrap faq" id="faq">
       <div><p class="eyebrow green"><span></span> COMMON QUESTIONS</p><h2>Electrical work, answered.</h2></div>
       <div>
         <details><summary>How much does an electrician cost in Maidstone?</summary><p>A standard call-out starts at £75 including attendance and the first hour of diagnostics. Additional labour is £55 per hour in 30-minute increments. An out-of-hours emergency call-out is £150 for the first hour.</p></details>
-        <details><summary>How much does a landlord EICR cost in Maidstone?</summary><p>A domestic EICR starts at £150 for a 1–2 bedroom property and £180 for a 3–4 bedroom property. We send the digital report within 24 hours of inspection.</p></details>
+        <details><summary>How much does a landlord EICR cost in Maidstone?</summary><p>A domestic EICR starts at £150 for a 1–2 bedroom property and £180 for a 3–4 bedroom property. We issue the report digitally after inspection. Commercial EICRs are quoted by circuit and distribution board.</p></details>
         <details><summary>How often does a landlord need an electrical inspection?</summary><p>For rented homes covered by the regulations in England, the fixed installation must be inspected and tested at least every five years, or sooner if the report specifies a shorter interval. <a href="https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance">Read the government guidance</a>.</p></details>
-        <details><summary>Are you OZEV-authorised for EV charger installations?</summary><p>Yes. We install home and workplace EV charge points, including tethered and untethered models. Grant eligibility depends on the customer, property and charge point. <a href="https://www.gov.uk/electric-vehicle-chargepoint-installers">Find an OZEV-authorised installer</a>.</p></details>
+        <details><summary>Are you OZEV-authorised for EV charger installations?</summary><p>Yes. We install tethered and untethered home and workplace charge points, including 7 kW and 22 kW models where the supply and vehicle support them. Grant eligibility depends on the customer, property and charge point. <a href="https://www.gov.uk/electric-vehicle-chargepoint-installers">Find an OZEV-authorised installer</a>.</p></details>
         <details><summary>Which electrical standards apply?</summary><p>We work to BS 7671, the 18th Edition IET Wiring Regulations, as applicable to the job. Part P applies to electrical safety in dwellings in England. We confirm certification and any required notification as part of the work. <a href="https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/ensure-you-are-up-to-date-with-bs-7671/">Current IET Wiring Regulations</a> · <a href="https://www.gov.uk/government/publications/electrical-safety-approved-document-p">Approved Document P</a>.</p></details>
-        <details><summary>Do you cover emergency call-outs outside Maidstone?</summary><p>Yes. We offer 24/7 emergency call-outs across Maidstone and the Kent areas listed above, subject to availability. Preparing an enquiry on this site does not dispatch an electrician.</p></details>
+        <details><summary>Do you cover emergency call-outs outside Maidstone?</summary><p>Yes. We offer 24/7 emergency call-outs across Maidstone and the Kent areas listed above, subject to availability. Call <a href="tel:+447901868383">07901 868383</a> to confirm availability. The website enquiry tool prepares details for you to share.</p></details>
+        <details><summary>What areas does A-Kay Electrics Ltd cover?</summary><p>We cover Maidstone postcodes ME14, ME15, ME16 and ME17, Medway including Rochester, Chatham, Gillingham and Rainham, plus Tonbridge, Sevenoaks and Swale.</p></details>
+        <details><summary>Do you carry out three-phase electrical work and commercial testing?</summary><p>Yes. We install and maintain 400 V three-phase distribution and machinery supplies. We also carry out commercial EICRs, emergency lighting and fire alarm work, data cabling, containment and PAT testing.</p></details>
         <details><summary>How long are your electrical quotes valid?</summary><p>Written email quotes are valid for 14 days. Payment is due on completion. If we need to order items costing over £250, we’ll tell you the deposit required before placing the order.</p></details>
       </div>
     </section>
     <section class="contact" id="contact">
       <div class="section wrap contact-grid">
-        <div><p class="eyebrow"><span></span> REQUEST A QUOTE</p><h2>Tell us what needs doing.</h2><p>Include the postcode, property type, work needed and preferred dates. For commercial work, add your site access requirements and any shutdown window.</p></div>
+        <div><p class="eyebrow"><span></span> REQUEST A QUOTE</p><h2>Tell us what needs doing.</h2><p>Include the postcode, property type, work needed and preferred dates. For commercial work, add your site access requirements and any shutdown window.</p><p><a class="phone-number" href="tel:+447901868383">07901 868383</a><br>Monday to Friday 9am–5pm<br>Saturday 9am–1pm</p><p>For out-of-hours call-outs, phone to check availability.</p></div>
         <form id="enquiry">
           <label for="service">Service</label>
           <select id="service" name="service" required><option value="">Choose a service</option><option>Fault finding and repairs</option><option>Lighting and sockets</option><option>Consumer units</option><option>Full or partial rewire</option><option>Electrical inspection</option><option>Home EV charging</option><option>Smart controls and alarms</option><option>Solar PV and battery storage</option><option>Commercial electrical work</option><option>Emergency call-out</option><option>Something else</option></select>
@@ -177,7 +442,7 @@
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
         <div><h2>Explore</h2><ul><li><a href="#services">Services</a></li><li><a href="#process">How it works</a></li><li><a href="#faq">FAQs</a></li></ul></div>
-        <div><h2>Contact</h2><ul><li><a href="#contact">Plan an electrical job</a></li><li><a href="#home">Back to top</a></li></ul></div>
+        <div><h2>Contact</h2><ul><li><a href="tel:+447901868383">Call 07901 868383</a></li><li><a href="#contact">Prepare a quote enquiry</a></li><li><a href="#home">Back to top</a></li></ul></div>
       </nav>
     </div>
     <div class="footer-base">

@@ -74,6 +74,13 @@ h1 em { color: var(--ink); font-style: normal; }
     0 4px 34px color-mix(in srgb, var(--primary) 60%, transparent);
 }
 .hero .mint:focus-visible { outline-color: var(--primary); }
+.phone-number { font: 700 clamp(20px, 2vw, 26px)/1.3 var(--display); font-variant-numeric: tabular-nums; }
+.hero .phone-number { font-size: clamp(20px, 2vw, 26px); }
+.trust-strip { background: var(--paper); border-block: 1px solid var(--secondary); }
+.trust-strip ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; padding: 22px 0; margin-block: 0; gap: 20px; }
+.trust-strip li { border-left: 3px solid var(--primary); padding-left: 12px; }
+.trust-strip strong, .trust-strip span { display: block; }
+.trust-strip span { font-size: 14px; font-weight: 500; }
 .section { padding-block: clamp(65px, 8vw, 112px); }
 .green span { background: var(--primary); }
 h2 { font-size: clamp(32px, 3vw, 36px); font-weight: 600; letter-spacing: -.015em; line-height: 1.2; }
@@ -134,6 +141,8 @@ h3 { font-size: clamp(22px, 2vw, 24px); font-weight: 600; letter-spacing: normal
 .contact { border-top: 2px solid var(--tertiary); background: var(--ink); color: var(--paper); }
 .contact h2 { color: var(--primary); margin-bottom: 18px; }
 .contact p { max-width: 42ch; }
+.contact p + p { margin-top: 16px; }
+.contact .phone-number { color: var(--primary); text-decoration: underline; text-underline-offset: .16em; }
 form { color: var(--ink); border: 1px solid var(--line); border-radius: 12px; background: var(--paper); padding: clamp(18px, 3vw, 32px); }
 form label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 7px; }
 form select, form input, form textarea { display: block; width: 100%; color: var(--ink); background: var(--paper); border-radius: 6px; border: 1px solid var(--line); padding: 11px; margin-bottom: 15px; }
@@ -173,6 +182,9 @@ form select { appearance: none; cursor: pointer; }
   h3, .service-list dt { font-size: 20px; }
   .eyebrow { font-size: 11px; }
   .price-amount { font-size: clamp(18px, 3.5vw, 22px); }
+  .phone-number, .hero .phone-number { font-size: clamp(18px, 3.5vw, 22px); }
+  .trust-strip ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trust-strip span { font-size: 13px; }
   .process li::before { font-size: 11px; }
   .form-note, #status, .footer-base, .policy-meta { font-size: 13px; }
   .wrap { width: calc(100% - 40px); }

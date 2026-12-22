@@ -6,7 +6,7 @@
 
 ## Who these terms cover
 
-These terms apply to agreed electrical installation, maintenance, fault finding, inspection, testing, EICRs and call-outs at domestic and commercial premises. A-KAY ELECTRICS LTD is registered under company number 13523520. Postal address Albany St, Maidstone, ME14 5AJ. Email [contact email pending]. Telephone [telephone pending].
+These terms apply to agreed electrical installation, maintenance, fault finding, inspection, testing, EICRs and call-outs at domestic and commercial premises. A-KAY ELECTRICS LTD is registered under company number 13523520. Postal address Albany St, Maidstone, ME14 5AJ. Email [contact email pending]. Telephone 07901 868383.
 
 ## Quotes and changes
 

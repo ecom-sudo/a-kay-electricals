@@ -6,7 +6,7 @@
 
 ## Who operates the website
 
-The website is operated by A-KAY ELECTRICS LTD, company number 13523520. Postal address Albany St, Maidstone, ME14 5AJ. Website [public website URL pending]. Email [contact email pending]. Telephone [telephone pending].
+The website is operated by A-KAY ELECTRICS LTD, company number 13523520. Postal address Albany St, Maidstone, ME14 5AJ. Website [public website URL pending]. Email [contact email pending]. Telephone 07901 868383.
 
 ## Website information and enquiries
 

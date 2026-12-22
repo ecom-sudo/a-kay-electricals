@@ -6,7 +6,7 @@
 
 ## Who we are
 
-A-KAY ELECTRICS LTD, company number 13523520, is the controller for the personal data covered by this policy. Our postal address is Albany St, Maidstone, ME14 5AJ. Email [contact email pending]. Telephone [telephone pending].
+A-KAY ELECTRICS LTD, company number 13523520, is the controller for the personal data covered by this policy. Our postal address is Albany St, Maidstone, ME14 5AJ. Email [contact email pending]. Telephone 07901 868383.
 
 ## Information we handle
 

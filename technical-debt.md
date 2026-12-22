@@ -2,7 +2,14 @@
 
 Connect quote delivery once the business provides an approved contact or endpoint. The form currently prepares a copyable enquiry on the visitor's device.
 
+- [ ] Confirm WhatsApp availability before adding a WhatsApp link. The booking and out-of-hours telephone number is confirmed and published.
+
 Provision a new free Cloudflare Turnstile widget and deploy the verifier when Cloudflare account access is available. Update the privacy and cookie disclosures with the active integration details when it goes live.
+
+## Website data to verify
+
+- [ ] Confirm the VAT number from the registration certificate. HMRC’s public checker returned no matching registration for the number supplied in the website brief. The website and structured data omit the number.
+- [ ] Connect and verify akayelectrics.co.uk before changing the canonical URL, public booking data and linked website references. It did not resolve when checked.
 
 ## Policy publication
 

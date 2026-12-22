@@ -6,6 +6,7 @@ const pages = {
   '/index.html': ['index.html', 'text/html; charset=utf-8'],
   '/styles.css': ['styles.css', 'text/css; charset=utf-8'],
   '/site.js': ['site.js', 'text/javascript; charset=utf-8'],
+  '/booking-spec.json': ['booking-spec.json', 'application/json; charset=utf-8'],
   '/turnstile.js': ['turnstile.js', 'text/javascript; charset=utf-8'],
   '/turnstile-config.js': ['turnstile-config.js', 'text/javascript; charset=utf-8'],
   '/assets/ak-zappi-hero.jpg': ['assets/ak-zappi-hero.jpg', 'image/jpeg'],
