@@ -8,7 +8,7 @@ const pages = {
   '/site.js': ['site.js', 'text/javascript; charset=utf-8'],
   '/turnstile.js': ['turnstile.js', 'text/javascript; charset=utf-8'],
   '/turnstile-config.js': ['turnstile-config.js', 'text/javascript; charset=utf-8'],
-  '/assets/electrician-hero.png': ['assets/electrician-hero.png', 'image/png'],
+  '/assets/ak-zappi-hero.jpg': ['assets/ak-zappi-hero.jpg', 'image/jpeg'],
   '/assets/service-previews.jpg': ['assets/service-previews.jpg', 'image/jpeg'],
   '/Policies/privacy-policy.html': ['Policies/privacy-policy.html', 'text/html; charset=utf-8'],
   '/Policies/terms-and-conditions.html': ['Policies/terms-and-conditions.html', 'text/html; charset=utf-8'],
