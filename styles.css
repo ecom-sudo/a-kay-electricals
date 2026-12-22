@@ -55,8 +55,9 @@ h1 em { color: var(--ink); font-style: normal; }
 .contact .eyebrow { color: var(--primary); }
 .hero .eyebrow span { box-shadow: 0 0 0 4px #36F36126, 0 0 14px #36F36180; }
 .hero .lede { color: var(--paper); }
-.hero .ghost { background: #000000c9; border-color: var(--secondary); color: #fff; }
-.hero .ghost:hover { background: var(--ink); }
+.hero .ghost { background: var(--secondary); border-color: var(--secondary); color: var(--ink); }
+.hero .ghost:hover { text-decoration: underline; text-underline-offset: .22em; }
+.hero .ghost:focus-visible { outline-color: var(--paper); }
 .lede { margin-top: 24px; color: var(--ink); max-width: 400px; font-size: clamp(16px, 1.4vw, 19px); }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
 .hero .mint {
@@ -90,11 +91,13 @@ h3 { font-size: 23px; letter-spacing: -.04em; line-height: 1.2; font-weight: 800
 .card p { font-size: 14px; margin: 9px 0 15px; max-width: 32ch; }
 .card a { margin-top: auto; align-self: start; display: inline-flex; align-items: center; min-height: 44px; padding-inline: 12px; border-radius: 7px; border: 1px solid var(--line); font-size: 13px; font-weight: 700; }
 .card a:hover { background: var(--primary); }
-.service-band { border-block: 1px solid var(--secondary); }
+.service-band { background: var(--secondary); }
+.service-band .eyebrow span { background: var(--ink); }
 .service-details > p:not(.eyebrow) { color: var(--ink); max-width: 72ch; margin-top: 18px; }
 .service-details p a, .faq p a { color: var(--ink); text-decoration: underline; text-underline-offset: .18em; }
 .service-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 34px; margin: 32px 0 0; }
 .service-list > div { border-top: 1px solid var(--line); padding: 17px 0; }
+.service-band .service-list > div { border-color: var(--ink); }
 .service-list dt { font: 800 21px var(--display); }
 .service-list dd { margin: 8px 0 0; line-height: 1.65; color: var(--ink); }
 .price-list { max-width: 900px; margin-block: 28px 0; }
@@ -103,12 +106,12 @@ h3 { font-size: 23px; letter-spacing: -.04em; line-height: 1.2; font-weight: 800
 .price-list dt { font-weight: 700; }
 .price-list dd { color: var(--ink); margin: 0; }
 .service-details > .button { margin-top: 22px; }
-.process { border-block: 1px solid var(--secondary); }
-.process .eyebrow span { background: var(--secondary); }
+.process { background: var(--tertiary); }
+.process .eyebrow span { background: var(--ink); }
 .faq .eyebrow span { background: var(--tertiary); }
 .process ol { margin: 38px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; counter-reset: steps; }
-.process li { border-top: 1px solid var(--secondary); padding-top: 16px; }
-.process li::before { counter-increment: steps; content: "0" counter(steps); display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; margin-bottom: 16px; color: var(--ink); background: var(--secondary); font-weight: 800; font-size: 13px; }
+.process li { background: var(--paper); border-radius: 12px; padding: 22px; }
+.process li::before { counter-increment: steps; content: "0" counter(steps); display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; margin-bottom: 16px; color: var(--ink); background: var(--tertiary); font-weight: 800; font-size: 13px; }
 .process li p { margin-top: 10px; max-width: 34ch; }
 .faq, .contact-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(30px, 6vw, 95px); align-items: start; }
 .faq details { border-top: 1px solid var(--line); }
