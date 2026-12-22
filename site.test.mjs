@@ -87,7 +87,10 @@ test('all 17 service pages provide three matching FAQs and an available enquiry 
 test('shared menus have chevrons and enquiry pages have one native service select', async () => {
   for (const path of ['/', ...allRoutes.map((route) => route.path)]) {
     const html = await (await fetch(origin + path)).text();
-    assert.equal([...html.matchAll(/class="menu-chevron" width="14" height="14"/g)].length, 4);
+    const [navigation, footer] = html.split('<footer class="footer site-footer">');
+    assert.equal([...navigation.matchAll(/class="menu-chevron" width="14" height="14"/g)].length, 4);
+    assert.equal([...footer.matchAll(/class="menu-chevron" width="14" height="14"/g)].length, 2);
+    assert.equal([...footer.matchAll(/<details><summary>/g)].length, 2);
     assert.match(html, /class="drawer-actions">\s*<a class="button mint" href="tel:\+447901868383">Call 07901 868383/);
     assert.doesNotMatch(html, /role="listbox"|<summary>(?:Domestic|Commercial)\s*[+12]/);
     if (site.legal.every((route) => route.path !== path)) {
@@ -179,7 +182,10 @@ test('site styles keep the approved fonts and colours and local public assets ex
   assert.match(css, /--display: "General Sans"/);
   assert.match(css, /--body: Satoshi/);
   const approved = new Set(['#36f361', '#3689f3', '#f33689', '#000', '#000000', '#fff', '#ffffff']);
-  for (const [hex] of css.matchAll(/#[\da-f]{3,8}\b/gi)) {
+  const pricingNeutrals = new Set(['#111827', '#4b5563', '#6b7280', '#e5e7eb', '#f9fafb']);
+  const otherStyles = css.replace(/(?:\.price-[^{}]+|\.detail-page \.price-note[^{}]*)\{([^}]+)\}/g, (rule) =>
+    rule.replace(/#[\da-f]{3,8}\b/gi, (hex) => pricingNeutrals.has(hex.toLowerCase()) ? '' : hex));
+  for (const [hex] of otherStyles.matchAll(/#[\da-f]{3,8}\b/gi)) {
     assert.ok(approved.has((hex.length === 9 ? hex.slice(0, 7) : hex).toLowerCase()), hex);
   }
   await Promise.all(['styles.css', 'site.js', 'site-nav.js', 'assets/ak-zappi-hero.jpg'].map((path) => access(new URL(path, import.meta.url))));

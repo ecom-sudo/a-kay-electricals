@@ -99,7 +99,27 @@
       },
       {
         "heading": "Cost, Quotes & Payment Terms",
-        "html": "<p>Domestic EICRs with A-Kay Electrics Ltd are priced transparently by property size:</p>\n    <ul>\n      <li><strong>1–2 Bedroom Properties:</strong> From £150</li>\n      <li><strong>3–4 Bedroom Properties:</strong> From £180</li>\n      <li><strong>Larger Properties (5+ Bedrooms or Multiple Consumer Units):</strong> Free written email quote valid for 14 days</li>\n    </ul>\n    <p>Payment is due upon completion of the inspection and issue of your report. Should remedial works be required, we issue a free written email quote valid for 14 days, with a deposit requested only where specialist materials or boards exceed £250.</p>"
+        "html": "",
+        "prices": [
+          [
+            "Domestic EICR",
+            "1–2 bedroom property",
+            "£150",
+            "From"
+          ],
+          [
+            "Domestic EICR",
+            "3–4 bedroom property",
+            "£180",
+            "From"
+          ],
+          [
+            "Larger properties",
+            "5+ bedrooms or multiple consumer units",
+            "Quote on request"
+          ]
+        ],
+        "terms": "Payment is due upon completion of the inspection and issue of your report. Should remedial works be required, we issue a free written email quote valid for 14 days, with a deposit requested only where specialist materials or boards exceed £250."
       }
     ],
     "faqs": [
@@ -139,7 +159,25 @@
       },
       {
         "heading": "Cost, Quotes & Payment Terms",
-        "html": "<p>We keep our fault-finding and emergency call-out pricing clear and predictable across both domestic and commercial properties:</p>\n    <ul>\n      <li><strong>Standard Hours Attendance &amp; First-Hour Diagnostic (Mon–Fri 09:</strong>00–17:00, Sat 09:00–13:00): £75, followed by £55 per hour thereafter</li>\n      <li><strong>Out-of-Hours Emergency Call-Out:</strong> £150 for the first hour</li>\n    </ul>\n    <p>Many common electrical faults are diagnosed and resolved within the first hour. If a fault requires major replacement parts or extensive rewiring, we make the circuit safe and provide a free written email quote valid for 14 days. Payment is due upon completion, with a deposit requested only where specialist materials or items exceed £250.</p>"
+        "html": "<p>Many common electrical faults are diagnosed and resolved within the first hour.</p>",
+        "prices": [
+          [
+            "Standard call-out",
+            "Attendance and first hour of diagnostics. Mon–Fri 09:00–17:00, Sat 09:00–13:00.",
+            "£75"
+          ],
+          [
+            "Additional labour",
+            "After the first hour",
+            "£55 / hr"
+          ],
+          [
+            "Out-of-hours emergency call-out",
+            "First hour",
+            "£150"
+          ]
+        ],
+        "terms": "If a fault requires major replacement parts or extensive rewiring, we make the circuit safe and provide a free written email quote valid for 14 days. Payment is due upon completion, with a deposit requested only where specialist materials or items exceed £250."
       }
     ],
     "faqs": [
@@ -219,7 +257,25 @@
       },
       {
         "heading": "Cost, Quotes & Payment Terms",
-        "html": "<p>We offer clear, flexible pricing depending on the scale of your lighting or outdoor power work:</p>\n    <ul>\n      <li><strong>Small Lighting Repairs, Light Fitting Swaps &amp; PIR Sensor Replacements:</strong> £75 first hour, followed by £55 per hour thereafter</li>\n      <li><strong>Full Room LED Upgrades, Garden Lighting Schemes &amp; SWA Outbuilding Supplies:</strong> Free written email quote valid for 14 days</li>\n    </ul>\n    <p>Payment is due upon completion of the work and testing. A deposit is only requested if your project requires specialist lighting fixtures, SWA cable drums, or switchgear exceeding £250.</p>"
+        "html": "",
+        "prices": [
+          [
+            "Small lighting repairs",
+            "Light fitting swaps and PIR sensor replacements. First hour.",
+            "£75"
+          ],
+          [
+            "Additional labour",
+            "After the first hour",
+            "£55 / hr"
+          ],
+          [
+            "Larger lighting and outdoor power projects",
+            "Room LED upgrades, garden lighting and SWA supplies to outbuildings",
+            "Quote on request"
+          ]
+        ],
+        "terms": "Free written quotes are sent by email and valid for 14 days. Payment is due upon completion of the work and testing. A deposit is only requested if your project requires specialist lighting fixtures, SWA cable drums, or switchgear exceeding £250."
       }
     ],
     "faqs": [
@@ -259,7 +315,25 @@
       },
       {
         "heading": "Cost, Quotes & Payment Terms",
-        "html": "<p>We keep pricing straightforward whether you need a single socket moved or a full kitchen and bathroom rewire:</p>\n    <ul>\n      <li><strong>Adding or Replacing Individual Sockets, Spurs or Bathroom Fans:</strong> £75 first hour, followed by £55 per hour thereafter</li>\n      <li><strong>Full Kitchen or Bathroom Electrical Refurbishments:</strong> Free written email quote valid for 14 days</li>\n    </ul>\n    <p>Payment is due upon completion of the work and testing. A deposit is only required if your project involves specialist accessories, showers, or switchgear exceeding £250.</p>"
+        "html": "",
+        "prices": [
+          [
+            "Small electrical jobs",
+            "Adding or replacing individual sockets, spurs or bathroom fans. First hour.",
+            "£75"
+          ],
+          [
+            "Additional labour",
+            "After the first hour",
+            "£55 / hr"
+          ],
+          [
+            "Electrical refurbishments",
+            "Full kitchen or bathroom projects",
+            "Quote on request"
+          ]
+        ],
+        "terms": "Free written quotes are sent by email and valid for 14 days. Payment is due upon completion of the work and testing. A deposit is only required if your project involves specialist accessories, showers, or switchgear exceeding £250."
       }
     ],
     "faqs": [
@@ -299,7 +373,27 @@
       },
       {
         "heading": "Cost, Quotes & Payment Terms",
-        "html": "<p>We offer clear, upfront pricing for smart heating and interlinked alarm installations across Maidstone and Kent:</p>\n    <ul>\n      <li><strong>Smart Thermostat &amp; Heating Receiver Wiring:</strong> From £120 (supply &amp; fit or customer-supplied unit installation)</li>\n      <li><strong>Interlinked Mains-Powered Smoke, Heat or CO Alarms:</strong> From £85 per alarm supplied and fitted</li>\n      <li><strong>Multi-Room Alarm Packages &amp; Multi-Zone Heating:</strong> Free written email quote valid for 14 days</li>\n    </ul>\n    <p>Payment is due upon completion of the installation and testing. A deposit is only requested where specialist multi-zone hardware or bulk alarm equipment exceeds £250.</p>"
+        "html": "",
+        "prices": [
+          [
+            "Smart thermostat and receiver wiring",
+            "Supply and fit or installation of a customer-supplied unit",
+            "£120",
+            "From"
+          ],
+          [
+            "Interlinked mains-powered alarms",
+            "Price per smoke, heat or CO alarm supplied and fitted",
+            "£85",
+            "From"
+          ],
+          [
+            "Multi-room alarms and multi-zone heating",
+            "Priced to the scope of the installation",
+            "Quote on request"
+          ]
+        ],
+        "terms": "Free written quotes are sent by email and valid for 14 days. Payment is due upon completion of the installation and testing. A deposit is only requested where specialist multi-zone hardware or bulk alarm equipment exceeds £250."
       }
     ],
     "faqs": [
@@ -619,7 +713,30 @@
       },
       {
         "heading": "Cost, Quotes & Payment Terms",
-        "html": "<p>We keep PAT testing and reactive maintenance pricing straightforward and transparent:</p>\n    <ul>\n      <li><strong>Commercial &amp; Landlord PAT Testing:</strong> Priced per appliance count via a free written email quote valid for 14 days</li>\n      <li><strong>Standard Reactive Maintenance Call-Out (Mon–Fri 09:</strong>00–17:00, Sat 09:00–13:00): £75 first hour, followed by £55 per hour thereafter</li>\n      <li><strong>Out-of-Hours Emergency Call-Out:</strong> £150 first hour</li>\n    </ul>\n    <p>In line with our commercial terms, payment is due upon completion and issue of your report or repair sign-off. A deposit is only requested if a reactive repair requires specialist parts or switchgear exceeding £250.</p>"
+        "html": "",
+        "prices": [
+          [
+            "Commercial and landlord PAT testing",
+            "Priced by appliance count",
+            "Quote on request"
+          ],
+          [
+            "Standard reactive maintenance call-out",
+            "First hour. Mon–Fri 09:00–17:00, Sat 09:00–13:00.",
+            "£75"
+          ],
+          [
+            "Additional labour",
+            "After the first hour",
+            "£55 / hr"
+          ],
+          [
+            "Out-of-hours emergency call-out",
+            "First hour",
+            "£150"
+          ]
+        ],
+        "terms": "Free written quotes are sent by email and valid for 14 days. In line with our commercial terms, payment is due upon completion and issue of your report or repair sign-off. A deposit is only requested if a reactive repair requires specialist parts or switchgear exceeding £250."
       }
     ],
     "faqs": [
@@ -687,7 +804,25 @@
       },
       {
         "heading": "Transparent Pricing & Terms",
-        "html": "<p>All written email quotes for Tonbridge homeowners and businesses are free and valid for 14 days. Standard fault finding is £75 for the first hour (£55/hr thereafter), and out-of-hours emergencies are £150 for the first hour. Payment is due upon completion, with a deposit required only for materials exceeding £250.</p>"
+        "html": "",
+        "prices": [
+          [
+            "Standard fault finding",
+            "First hour",
+            "£75"
+          ],
+          [
+            "Additional labour",
+            "After the first hour",
+            "£55 / hr"
+          ],
+          [
+            "Out-of-hours emergency call-out",
+            "First hour",
+            "£150"
+          ]
+        ],
+        "terms": "Free written quotes are sent by email and valid for 14 days. Payment is due upon completion, with a deposit required only for materials exceeding £250."
       }
     ],
     "faqs": [

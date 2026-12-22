@@ -44,3 +44,11 @@ mobile.addEventListener('change', ({ matches }) => {
   closeDesktopMenus();
 });
 document.documentElement.classList.add('navigation-ready');
+
+const wideFooter = matchMedia('(min-width: 768px)');
+const footerGroups = document.querySelectorAll('.footer-service-group details');
+function syncFooterGroups() {
+  for (const group of footerGroups) group.open = wideFooter.matches;
+}
+syncFooterGroups();
+wideFooter.addEventListener('change', syncFooterGroups);

@@ -1,8 +1,9 @@
-import { address, company, escape, site } from './site-data.mjs';
+import { company, escape, site } from './site-data.mjs';
 
 const { domestic, commercial, trust, legal } = site;
 const contactLinks = [...trust, { label: 'Guide prices', path: '/#pricing' }, { label: 'FAQs', path: '/#faq' }];
 const headerLinks = [...trust, { label: 'Prices & FAQs', path: '/#pricing' }];
+const chevron = '<svg class="menu-chevron" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="m3 5 4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 function links(items, current) {
   return items.map(({ label, path }) => `<li><a href="${escape(path)}"${path === current ? ' aria-current="page"' : ''}>${escape(label)}</a></li>`).join('\n');
@@ -10,7 +11,7 @@ function links(items, current) {
 
 function group(label, items, current) {
   return `<details class="menu-group"><summary>${label}
-    <svg class="menu-chevron" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="m3 5 4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    ${chevron}
     </summary><ul>${links(items, current)}</ul></details>`;
 }
 
@@ -36,14 +37,22 @@ export function header(current, enquiry = false) {
   </header>`;
 }
 
+function footerGroup(label, items, current) {
+  return `<div class="footer-service-group">
+    <h2>${escape(label)}</h2>
+    <details><summary>${escape(label)}${chevron}</summary><ul>${links(items, current)}</ul></details>
+  </div>`;
+}
+
 export function footer(current) {
+  const { streetAddress, addressLocality, postalCode } = company.address;
   return `<footer class="footer site-footer"><div class="wrap">
     <nav class="footer-columns" aria-label="Footer navigation">
-      <div><h2>Residential services</h2><ul>${links(domestic, current)}</ul></div>
-      <div><h2>Commercial &amp; industrial</h2><ul>${links(commercial, current)}</ul></div>
+      ${footerGroup('Residential services', domestic, current)}
+      ${footerGroup('Commercial & industrial', commercial, current)}
       <div><h2>About us &amp; contact</h2><ul>${links(contactLinks, current)}
         <li><a class="phone-number" href="tel:${company.telephone}">${escape(company.phone)}</a></li>
-      </ul><p>${escape(company.hours)}</p><p>${escape(address)}</p></div>
+      </ul><p>${escape(company.hours)}</p><p>${escape(`${streetAddress}, ${addressLocality}, ${postalCode}`)}</p></div>
     </nav>
     <div class="footer-legal">
       <div class="footer-company"><p>${escape(company.name)}</p><p>Company Registration No. ${company.number}</p><p>© 2026. All rights reserved.</p></div>

@@ -2,6 +2,7 @@ import { address, company, escape, homeFaqs, offers, pages, projects, readText, 
 import { footer, header } from './render-shell.mjs';
 import { about, whyUs } from './trust-content.mjs';
 import { enquiryForm } from './enquiry-form.mjs';
+import { homePrices, priceList } from './pricing.mjs';
 
 const homeTemplate = await readText('index.html');
 const policies = new Map(await Promise.all(site.legal.map(async ({ path }) => {
@@ -81,7 +82,27 @@ function shell(path, title, description, body, schema, enquiry = '') {
 }
 
 function sectionMarkup(sections) {
-  return sections.map(({ heading, html }) => `<section><h2>${escape(heading)}</h2>${html}</section>`).join('\n');
+  return sections.map(({ heading, html, prices, terms }) => `<section><h2>${escape(heading)}</h2>${html ?? ''}${prices ? priceList(prices) : ''}${terms ? `<p class="price-note">${escape(terms)}</p><a class="button dark" href="#contact">Prepare a quote enquiry</a>` : ''}</section>`).join('\n');
+}
+
+const coverage = [
+  ['Maidstone (Home Base)', 'ME14, ME15, ME16 and ME17, including Maidstone town centre, Bearsted, Loose, Allington, Barming and surrounding villages.'],
+  ['Medway', 'Rochester, Chatham, Gillingham, Rainham and Strood.', '/areas/medway'],
+  ['Tonbridge', 'Tonbridge, Hildenborough and Hadlow. TN9–TN12.', '/areas/tonbridge'],
+  ['Sevenoaks', 'Sevenoaks, Riverhead, Seal and Otford. TN13–TN15.', '/areas/sevenoaks'],
+  ['Swale', 'Sittingbourne, Faversham and Sheerness. ME9–ME13.', '/areas/swale'],
+];
+
+function coverageSection() {
+  const tiles = coverage.map(([name, description, path]) => `<li>
+    <h3>${path ? `<a href="${path}">${escape(name)}</a>` : escape(name)}</h3>
+    <p>${escape(description)}</p></li>`).join('');
+  return `<section class="coverage" aria-labelledby="coverage-title">
+    <h2 id="coverage-title">Areas We Cover Across Maidstone &amp; Kent</h2>
+    <p>Based at Albany Street in Maidstone (ME14 5AJ), A-Kay Electrics Ltd provides domestic, commercial, and industrial electrical services across Maidstone and surrounding Kent towns. With direct road links via the M20, A229, A249, and A26, we respond promptly to planned projects, EICRs, and urgent fault-finding call-outs.</p>
+    <ul class="coverage-grid">${tiles}</ul>
+    <p class="coverage-note">Not sure if your postcode is covered? Call <a href="tel:${company.telephone}">${escape(company.phone)}</a> or include your postcode in our <a href="#contact">online quote enquiry tool</a>.</p>
+  </section>`;
 }
 
 function detail(path, page, kind) {
@@ -90,7 +111,7 @@ function detail(path, page, kind) {
       provider, areaServed: company.areaServed, url: url(path) }
     : { '@type': kind, '@id': url(path) + '#page', name: page.heading, url: url(path), mainEntity: provider };
   const business = page.postcodes ? { ...electrician, areaServed: [...company.areaServed, page.postcodes] } : electrician;
-  const pageExtras = path === '/about-projects' ? `<section><h2>Recent projects</h2>${projectCards(4)}</section>` : '';
+  const pageExtras = path === '/about-projects' ? `<section><h2>Recent projects</h2>${projectCards(4)}</section>${coverageSection()}` : '';
   const detailFaq = `<section id="faq"><h2>Frequently asked questions</h2>${faqMarkup(page.faqs)}</section>`;
   const postcode = page.postcodes ? `<p><strong>Local postcodes</strong> ${escape(page.postcodes)}. Call to confirm coverage and availability for your address.</p>` : '';
   const body = `<nav class="page-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a></nav>
@@ -153,6 +174,7 @@ export function renderHome() {
     .replace('<!-- FOOTER -->', () => footer('/'))
     .replace('<!-- STRUCTURED_DATA -->', () => jsonLd(homeSchema()))
     .replace('<!-- SECTOR_GATEWAY -->', () => sectorGateway())
+    .replace('<!-- GUIDE_PRICES -->', () => priceList(homePrices))
     .replace('<!-- PROJECTS -->', () => `<section class="section wrap" id="projects"><h2>Recent projects</h2>${projectCards(3, true)}<div class="actions"><a class="button dark" href="/about-projects">About us &amp; recent projects</a></div></section>`)
     .replace('<!-- TRUST_BANNER -->', '<section class="trust-banner"><div class="section wrap"><h2>Why choose us vs. cowboy electricians?</h2><p>Check the trader’s credentials, agree the price in writing and ask what paperwork you’ll receive.</p><div class="actions"><a class="button dark" href="/why-us-vs-cowboy-electricians">Read the homeowner guide</a></div></div></section>')
     .replace('<!-- AREA_LINKS -->', () => `<nav class="wrap area-links" aria-label="Area guides">${areaLinks}</nav>`)
