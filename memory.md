@@ -15,6 +15,8 @@ A-Kay Electricals Ltd needs a residential services website. Confirm business con
 
 ## Website content and design
 
+- Owner-approved palette: primary `#36F361`, secondary `#3689F3`, third `#F33689`. Keep the exact colours in `styles.css` and use darker shades for small text on light backgrounds.
+
 - Use the owner-supplied electrician and charger photograph as the full-bleed hero. Use illustrative photographic previews for the existing service cards. Avoid directional arrow icons.
 - Keep A-Kay Electrics Limited and Registration 13523520 on separate footer lines.
 - Companies House records A-KAY ELECTRICS LTD, registration 13523520, incorporated 21 July 2021. The owner supplied 10+ years of industry experience, OZEV authorisation and coverage across Maidstone ME14–ME17, Medway (Rochester, Chatham, Gillingham and Rainham), Tonbridge, Sevenoaks and Swale.
