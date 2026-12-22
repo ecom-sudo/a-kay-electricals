@@ -6,6 +6,18 @@ import worker from './turnstile-worker.mjs';
 const html = await readFile(new URL('index.html', import.meta.url), 'utf8');
 const css = await readFile(new URL('styles.css', import.meta.url), 'utf8');
 
+test('the homepage and policy pages load the approved web fonts', async () => {
+  const links = [...html.matchAll(/href="(Policies\/[\w-]+\.html)"/g)];
+  const pages = await Promise.all(links.map(([, path]) => readFile(new URL(path, import.meta.url), 'utf8')));
+  for (const page of [html, ...pages]) {
+    assert.match(page, /api\.fontshare\.com\/v2\/css\?f%5B%5D=clash-display%40500%2C600&amp;display=swap/);
+    assert.match(page, /api\.fontshare\.com\/v2\/css\?f%5B%5D=satoshi%40400%2C500%2C700&amp;display=swap/);
+    assert.doesNotMatch(page, /fonts\.googleapis\.com/);
+  }
+  assert.match(css, /--display: "Clash Display"/);
+  assert.match(css, /--body: Satoshi/);
+});
+
 test('the shared stylesheet uses only the approved accents and black and white', () => {
   const approved = new Set(['#36f361', '#3689f3', '#f33689', '#000', '#000000', '#fff', '#ffffff']);
   for (const [hex] of css.matchAll(/#[\da-f]{3,8}\b/gi)) {

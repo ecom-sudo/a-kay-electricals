@@ -15,6 +15,8 @@ A-Kay Electricals Ltd needs a residential services website. Confirm business con
 
 ## Website content and design
 
+- Owner-approved typography is locked to Clash Display (500/600) for headings and numeric highlights, and Satoshi (400/500/700) for body, navigation, buttons, labels and legal notes. Apply the exact responsive scale and spacing in [brand.md](brand.md#approved-website-typography). Any typography change requires owner approval.
+
 - Owner-approved palette: primary `#36F361`, secondary `#3689F3`, third `#F33689`. Use the exact accent colours in `styles.css`, with black and white for text and surfaces.
 
 - Use the owner-supplied electrician and charger photograph as the full-bleed hero. Use illustrative photographic previews for the existing service cards. Avoid directional arrow icons.
